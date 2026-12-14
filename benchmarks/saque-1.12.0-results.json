@@ -1,0 +1,62 @@
+{
+  "version": "1.12.0",
+  "date": "2026-10-28",
+  "source_log": "build/raid-test-1.12.0.log",
+  "validation": "build and focused Minecraft raid suite; mining-specific code unchanged",
+  "java_tests": 27,
+  "python_tests": 9,
+  "rounds": [
+    {
+      "round": 0,
+      "kills": 28,
+      "ticks": 476,
+      "seconds": 23.8,
+      "min_health": 16.5,
+      "backward_ticks": 220,
+      "sideways_ticks": 324,
+      "max_stationary_ticks": 0
+    },
+    {
+      "round": 1,
+      "kills": 28,
+      "ticks": 448,
+      "seconds": 22.4,
+      "min_health": 20.0,
+      "backward_ticks": 232,
+      "sideways_ticks": 312,
+      "max_stationary_ticks": 0
+    },
+    {
+      "round": 2,
+      "kills": 28,
+      "ticks": 528,
+      "seconds": 26.4,
+      "min_health": 20.0,
+      "backward_ticks": 286,
+      "sideways_ticks": 342,
+      "max_stationary_ticks": 0
+    }
+  ],
+  "credited_kills": [
+    28,
+    28,
+    28
+  ],
+  "total_credited_kills": 84,
+  "mean_seconds": 24.2,
+  "known_reward": [
+    32,
+    48,
+    -3
+  ],
+  "reward_cases": [
+    "native chest after scoreboard transition",
+    "delayed interaction entity without marker"
+  ],
+  "critical_health_case": {
+    "initial_health": 5,
+    "min_health": 5.0,
+    "backward_ticks": 96,
+    "passed": true
+  }
+}

@@ -1,0 +1,36 @@
+﻿{
+    "version":  "1.25.5",
+    "installed_at":  "2026-10-31T11:16:33.1220771-03:00",
+    "sha256":  "6D95D35127639E83AAC402E445114E580F94CAA5D9C21E712F289113E5C47B1F",
+    "minecraft_closed":  2,
+    "profiles":  [
+                     {
+                         "profile":  "Modrinth-1.21",
+                         "destination":  "C:\\Users\\Matheus Marinho\\AppData\\Roaming\\ModrinthApp\\profiles\\1.21\\mods\\avisa-areia-1.25.5.jar",
+                         "config":  "C:\\Users\\Matheus Marinho\\AppData\\Roaming\\ModrinthApp\\profiles\\1.21\\config\\avisaareia.properties",
+                         "hadConfig":  true,
+                         "backup":  "C:\\Users\\Matheus Marinho\\avisa-areia\\build\\mod-backups\\20261031-111632-discord\\Modrinth-1.21",
+                         "jars":  [
+                                      {
+                                          "original":  "C:\\Users\\Matheus Marinho\\AppData\\Roaming\\ModrinthApp\\profiles\\1.21\\mods\\avisa-areia-1.25.4.jar",
+                                          "disabled":  "C:\\Users\\Matheus Marinho\\AppData\\Roaming\\ModrinthApp\\profiles\\1.21\\mods\\avisa-areia-1.25.4.jar.disabled",
+                                          "backup":  "C:\\Users\\Matheus Marinho\\avisa-areia\\build\\mod-backups\\20261031-111632-discord\\Modrinth-1.21\\avisa-areia-1.25.4.jar"
+                                      }
+                                  ]
+                     },
+                     {
+                         "profile":  "SKLauncher-1.21.11",
+                         "destination":  "C:\\Users\\Matheus Marinho\\AppData\\Roaming\\.minecraft\\instances\\Avisa_Areia_1.21.11\\mods\\avisa-areia-1.25.5.jar",
+                         "config":  "C:\\Users\\Matheus Marinho\\AppData\\Roaming\\.minecraft\\instances\\Avisa_Areia_1.21.11\\config\\avisaareia.properties",
+                         "hadConfig":  true,
+                         "backup":  "C:\\Users\\Matheus Marinho\\avisa-areia\\build\\mod-backups\\20261031-111632-discord\\SKLauncher-1.21.11",
+                         "jars":  [
+                                      {
+                                          "original":  "C:\\Users\\Matheus Marinho\\AppData\\Roaming\\.minecraft\\instances\\Avisa_Areia_1.21.11\\mods\\avisa-areia-1.25.4.jar",
+                                          "disabled":  "C:\\Users\\Matheus Marinho\\AppData\\Roaming\\.minecraft\\instances\\Avisa_Areia_1.21.11\\mods\\avisa-areia-1.25.4.jar.disabled",
+                                          "backup":  "C:\\Users\\Matheus Marinho\\avisa-areia\\build\\mod-backups\\20261031-111632-discord\\SKLauncher-1.21.11\\avisa-areia-1.25.4.jar"
+                                      }
+                                  ]
+                     }
+                 ]
+}

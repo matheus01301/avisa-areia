@@ -1,0 +1,20 @@
+{
+	"schemaVersion": 1,
+	"id": "avisaareia",
+	"version": "${version}",
+	"name": "Avisa Areia",
+	"description": "Avisa quando aparece areia perto de você enquanto minera e anota onde ela aparece.",
+	"authors": ["Matheus Marinho"],
+	"license": "MIT",
+	"environment": "client",
+	"entrypoints": {
+		"client": ["avisaareia.AvisaAreia"]
+	},
+	"mixins": ["avisaareia.mixins.json"],
+	"depends": {
+		"fabricloader": ">=0.18.4",
+		"minecraft": "~1.21.11",
+		"java": ">=21",
+		"fabric-api": "*"
+	}
+}

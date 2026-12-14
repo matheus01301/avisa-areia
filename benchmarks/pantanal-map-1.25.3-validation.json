@@ -1,0 +1,7 @@
+{
+  "version_prepared": "1.25.3",
+  "java_tests": 77,
+  "python_tests": 17,
+  "jar_sha256": "CD339EF9681E9673536BA61E57E3909776A326771BE7DB9320E2BB07F1FBC722",
+  "purpose": "Full loaded arena export and real chest coordinates; experimental combat changes deferred until complete-map replay."
+}

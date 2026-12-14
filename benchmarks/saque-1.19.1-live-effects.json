@@ -1,0 +1,31 @@
+{
+  "EFEITO: CONGELAMENTO": {
+    "derrota": 2,
+    "recompensa": 1
+  },
+  "EFEITO: ESCURIDÃO": {
+    "recompensa": 4
+  },
+  "EFEITO: REGENERAÇÃO SOMBRIA": {
+    "recompensa": 3
+  },
+  "EFEITO: FRENESI": {
+    "derrota": 3
+  },
+  "EFEITO DE SORTE: VENTOS FAVORÁVEIS": {
+    "recompensa": 1
+  },
+  "EFEITO DE SORTE: FRENESI DA TRIPULAÇÃO": {
+    "derrota": 1,
+    "recompensa": 1
+  },
+  "EFEITO: PESTE": {
+    "recompensa": 1
+  },
+  "EFEITO DE SORTE: REGENERAÇÃO": {
+    "recompensa": 1
+  },
+  "EFEITO DE SORTE: PROTEÇÃO DIVINA": {
+    "derrota": 1
+  }
+}

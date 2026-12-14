@@ -1,0 +1,49 @@
+{
+  "version": "1.11.0",
+  "date": "2026-10-28",
+  "environment": "local integrated Minecraft 1.21.11; active vanilla AI; no armor, healing, strength or natural regeneration; Sharpness V netherite sword; boosted player attack speed",
+  "source_log": "build/full-test-1.11.0.log",
+  "java_tests": 23,
+  "python_tests": 9,
+  "rounds": [
+    {
+      "round": 0,
+      "kills": 28,
+      "ticks": 652,
+      "seconds": 32.6,
+      "min_health": 19.0,
+      "backward_ticks": 340,
+      "sideways_ticks": 432,
+      "max_stationary_ticks": 2
+    },
+    {
+      "round": 1,
+      "kills": 28,
+      "ticks": 1012,
+      "seconds": 50.6,
+      "min_health": 14.5,
+      "backward_ticks": 458,
+      "sideways_ticks": 770,
+      "max_stationary_ticks": 0
+    },
+    {
+      "round": 2,
+      "kills": 28,
+      "ticks": 1256,
+      "seconds": 62.8,
+      "min_health": 17.0,
+      "backward_ticks": 686,
+      "sideways_ticks": 858,
+      "max_stationary_ticks": 2
+    }
+  ],
+  "critical_health_case": {
+    "initial_health": 5,
+    "min_health": 5.0,
+    "backward_ticks": 98,
+    "active_zombies": 6,
+    "passed": true
+  },
+  "total_kills": 84,
+  "mean_seconds": 48.666666666666664
+}

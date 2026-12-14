@@ -1,0 +1,11 @@
+{
+  "player": "AtlasOfWar",
+  "connected": true,
+  "rejoining": false,
+  "rejoinStatus": "Reconectado ao RankUP; ciclo de Saque retomado.",
+  "attentionPaused": false,
+  "status": "Saque: indo para a primeira \u00e1rea \u00b7 H para parar \u00b7 dificuldade: Dif\u00edcil",
+  "loop": true,
+  "raiding": true,
+  "difficulty": "dificil"
+}

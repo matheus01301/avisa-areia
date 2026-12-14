@@ -1,0 +1,123 @@
+{
+  "selected": [
+    {
+      "source": "mobs-1793453604728.json.gz",
+      "target": "benchmarks\\pantanal-recorded-mobs\\frenesi-derrota.json.gz",
+      "mobs": 32
+    },
+    {
+      "source": "mobs-1793453441679.json.gz",
+      "target": "benchmarks\\pantanal-recorded-mobs\\frenesi-recompensa.json.gz",
+      "mobs": 32
+    },
+    {
+      "source": "mobs-1793453212967.json.gz",
+      "target": "benchmarks\\pantanal-recorded-mobs\\congelamento-recompensa.json.gz",
+      "mobs": 32
+    },
+    {
+      "source": "mobs-1793448849771.json.gz",
+      "target": "benchmarks\\pantanal-recorded-mobs\\congelamento-derrota.json.gz",
+      "mobs": 31
+    }
+  ],
+  "damage_samples": {
+    "[N\u00edvel 1] Marujo Recruta do Pantanal": 2259,
+    "[N\u00edvel 1] Cors\u00e1rio da Areia do Pantanal": 2249,
+    "[N\u00edvel 1] Devorador do Pantanal": 1979,
+    "[N\u00edvel 1] Praga do Por\u00e3o do Pantanal": 914,
+    "[N\u00edvel 1] Arpoador": 853,
+    "[N\u00edvel 1] Grumete": 234
+  },
+  "damage_medians": {
+    "[N\u00edvel 1] Marujo Recruta do Pantanal": 83,
+    "[N\u00edvel 1] Cors\u00e1rio da Areia do Pantanal": 82,
+    "[N\u00edvel 1] Devorador do Pantanal": 82,
+    "[N\u00edvel 1] Praga do Por\u00e3o do Pantanal": 86.0,
+    "[N\u00edvel 1] Arpoador": 75,
+    "[N\u00edvel 1] Grumete": 83.0
+  },
+  "freeze_curve": [
+    {
+      "frozenTicks": 40,
+      "speedRatio": 0.7750702527628541,
+      "samples": 26
+    },
+    {
+      "frozenTicks": 45,
+      "speedRatio": 0.7507036384367246,
+      "samples": 35
+    },
+    {
+      "frozenTicks": 50,
+      "speedRatio": 0.7270360005965572,
+      "samples": 35
+    },
+    {
+      "frozenTicks": 55,
+      "speedRatio": 0.7031168895677915,
+      "samples": 38
+    },
+    {
+      "frozenTicks": 60,
+      "speedRatio": 0.6802638288299446,
+      "samples": 34
+    },
+    {
+      "frozenTicks": 65,
+      "speedRatio": 0.6574496922323965,
+      "samples": 38
+    },
+    {
+      "frozenTicks": 70,
+      "speedRatio": 0.6375643692817087,
+      "samples": 31
+    },
+    {
+      "frozenTicks": 75,
+      "speedRatio": 0.6154746886124774,
+      "samples": 32
+    },
+    {
+      "frozenTicks": 80,
+      "speedRatio": 0.5937663207533793,
+      "samples": 30
+    },
+    {
+      "frozenTicks": 85,
+      "speedRatio": 0.5719670828908201,
+      "samples": 31
+    },
+    {
+      "frozenTicks": 90,
+      "speedRatio": 0.5514934960975408,
+      "samples": 30
+    },
+    {
+      "frozenTicks": 95,
+      "speedRatio": 0.5309290020271386,
+      "samples": 24
+    },
+    {
+      "frozenTicks": 100,
+      "speedRatio": 0.5102173780057137,
+      "samples": 19
+    },
+    {
+      "frozenTicks": 105,
+      "speedRatio": 0.4837963226628714,
+      "samples": 11
+    },
+    {
+      "frozenTicks": 110,
+      "speedRatio": 0.4687141821810272,
+      "samples": 7
+    },
+    {
+      "frozenTicks": 115,
+      "speedRatio": 0.4442001235423489,
+      "samples": 6
+    }
+  ],
+  "map": "benchmarks/pantanal-arena.json.gz"
+}

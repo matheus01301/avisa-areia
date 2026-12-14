@@ -1,0 +1,14 @@
+{
+  "nick": "NexoAzul3591",
+  "installation": "Areia NexoAzul3591",
+  "minecraft": "1.21.11",
+  "fabric": "0.18.4",
+  "mod": "1.25.5",
+  "memoryGiB": 2,
+  "gameDir": "C:\\Users\\Matheus Marinho\\AppData\\Roaming\\.minecraft\\instances\\Avisa_Areia_NexoAzul3591",
+  "java": "C:\\Users\\Matheus Marinho\\AppData\\Roaming\\AvisaAreiaInstances\\NexoAzul3591\\java21\\bin\\javaw.exe",
+  "startupVerified": true,
+  "serverConnectionMade": false,
+  "vpnConfigured": false,
+  "modSHA256": "6D95D35127639E83AAC402E445114E580F94CAA5D9C21E712F289113E5C47B1F"
+}

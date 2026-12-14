@@ -1,0 +1,124 @@
+{
+  "island": "Ilha Pantanal",
+  "difficulty": "facil",
+  "capture_folders": [
+    "build/raid-observation/20261030-210230",
+    "build/raid-observation/20261030-211648"
+  ],
+  "reports": [
+    {
+      "time": "21:04:25",
+      "server_reported_kills": 0,
+      "server_reported_deaths": 5,
+      "waves_completed": 0,
+      "waves_total": 13
+    },
+    {
+      "time": "21:05:09",
+      "server_reported_kills": 3,
+      "server_reported_deaths": 4,
+      "waves_completed": 0,
+      "waves_total": 13
+    },
+    {
+      "time": "21:05:58",
+      "server_reported_kills": 6,
+      "server_reported_deaths": 8,
+      "waves_completed": 0,
+      "waves_total": 13
+    },
+    {
+      "time": "21:06:35",
+      "server_reported_kills": 0,
+      "server_reported_deaths": 8,
+      "waves_completed": 0,
+      "waves_total": 13
+    },
+    {
+      "time": "21:07:08",
+      "server_reported_kills": 0,
+      "server_reported_deaths": 1,
+      "waves_completed": 0,
+      "waves_total": 13
+    },
+    {
+      "time": "21:07:54",
+      "server_reported_kills": 0,
+      "server_reported_deaths": 1,
+      "waves_completed": 0,
+      "waves_total": 13
+    },
+    {
+      "time": "21:10:33",
+      "server_reported_kills": 0,
+      "server_reported_deaths": 14,
+      "waves_completed": 0,
+      "waves_total": 13
+    },
+    {
+      "time": "21:10:55",
+      "server_reported_kills": 0,
+      "server_reported_deaths": 10,
+      "waves_completed": 0,
+      "waves_total": 13
+    },
+    {
+      "time": "21:11:42",
+      "server_reported_kills": 6,
+      "server_reported_deaths": 1,
+      "waves_completed": 0,
+      "waves_total": 13
+    },
+    {
+      "time": "21:12:05",
+      "server_reported_kills": 0,
+      "server_reported_deaths": 3,
+      "waves_completed": 0,
+      "waves_total": 13
+    },
+    {
+      "time": "21:13:41",
+      "server_reported_kills": 31,
+      "server_reported_deaths": 1,
+      "waves_completed": 0,
+      "waves_total": 13
+    },
+    {
+      "time": "21:14:20",
+      "server_reported_kills": 0,
+      "server_reported_deaths": 1,
+      "waves_completed": 0,
+      "waves_total": 13
+    },
+    {
+      "time": "21:15:36",
+      "server_reported_kills": 5,
+      "server_reported_deaths": 1,
+      "waves_completed": 0,
+      "waves_total": 13
+    },
+    {
+      "time": "21:16:30",
+      "server_reported_kills": 6,
+      "server_reported_deaths": 4,
+      "waves_completed": 0,
+      "waves_total": 13
+    },
+    {
+      "time": "21:17:25",
+      "server_reported_kills": 0,
+      "server_reported_deaths": 4,
+      "waves_completed": 0,
+      "waves_total": 13
+    }
+  ],
+  "recommended_power_displayed": 7894,
+  "player_power_displayed": 656,
+  "real_victory_verified": false,
+  "observed_hazards": [
+    "cobwebs",
+    "congelamento",
+    "escuridao",
+    "regeneracao sombria"
+  ]
+}

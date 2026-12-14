@@ -1,0 +1,76 @@
+{
+  "version": "1.13.0",
+  "date": "2026-10-28",
+  "source_log": "build/raid-test-1.13.0.log",
+  "validation": "build and focused Minecraft raid suite",
+  "java_tests": 27,
+  "python_tests": 9,
+  "straggler_cases": [
+    {
+      "scenario": 0,
+      "credited_kills": 2,
+      "reward_opened_after_zero": true
+    },
+    {
+      "scenario": 1,
+      "credited_kills": 2,
+      "reward_opened_after_zero": true
+    },
+    {
+      "scenario": 2,
+      "credited_kills": 2,
+      "reward_opened_after_zero": true
+    },
+    {
+      "scenario": 3,
+      "credited_kills": 2,
+      "reward_opened_after_zero": true
+    }
+  ],
+  "patrol_without_loaded_target": true,
+  "last_seen_memory": true,
+  "rounds": [
+    {
+      "round": 0,
+      "kills": 28,
+      "ticks": 470,
+      "seconds": 23.5,
+      "min_health": 20.0,
+      "backward_ticks": 232,
+      "sideways_ticks": 338,
+      "max_stationary_ticks": 0
+    },
+    {
+      "round": 1,
+      "kills": 28,
+      "ticks": 392,
+      "seconds": 19.6,
+      "min_health": 20.0,
+      "backward_ticks": 206,
+      "sideways_ticks": 238,
+      "max_stationary_ticks": 6
+    },
+    {
+      "round": 2,
+      "kills": 28,
+      "ticks": 522,
+      "seconds": 26.1,
+      "min_health": 20.0,
+      "backward_ticks": 274,
+      "sideways_ticks": 378,
+      "max_stationary_ticks": 0
+    }
+  ],
+  "credited_kills": [
+    28,
+    28,
+    28
+  ],
+  "mean_seconds": 23.066666666666666,
+  "critical_health_case": {
+    "initial_health": 5,
+    "min_health": 5.0,
+    "backward_ticks": 88,
+    "passed": true
+  }
+}

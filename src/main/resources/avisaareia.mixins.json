@@ -1,0 +1,17 @@
+{
+	"required": true,
+	"package": "avisaareia.mixin",
+	"compatibilityLevel": "JAVA_21",
+	"client": [
+		"ClientLevelMixin",
+		"GameRendererMixin",
+		"MinecraftInputMixin",
+		"FramerateLimitTrackerMixin",
+		"RaidMessagesMixin",
+		"RaidBossOverlayAccessor",
+		"AttentionPositionMixin"
+	],
+	"injectors": {
+		"defaultRequire": 1
+	}
+}

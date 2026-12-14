@@ -1,0 +1,35 @@
+{
+  "navigation_goal_factors": {
+    "[N\u00edvel 1] Arpoador": {
+      "normal": 0.9,
+      "frenzyExtra": 1.0
+    },
+    "[N\u00edvel 1] Cors\u00e1rio da Areia do Pantanal": {
+      "normal": 1.1,
+      "frenzyExtra": 1.0
+    },
+    "[N\u00edvel 1] Devorador do Pantanal": {
+      "normal": 1.1,
+      "frenzyExtra": 1.0
+    },
+    "[N\u00edvel 1] Grumete": {
+      "normal": 1.1,
+      "frenzyExtra": 1.0
+    },
+    "[N\u00edvel 1] Marujo Recruta do Pantanal": {
+      "normal": 1.1,
+      "frenzyExtra": 1.0
+    },
+    "[N\u00edvel 1] Praga do Por\u00e3o do Pantanal": {
+      "normal": 1.1,
+      "frenzyExtra": 1.0
+    }
+  },
+  "basis": "Measured ground pursuit p90, real Pantanal versus native replay. Navigation goal factors affect displacement quadratically. Frenzy retains measured attribute multiplier 1.25.",
+  "verification": "benchmarks/pantanal-motion-verification.json",
+  "limits": [
+    "Grumete Frenzy has only 8 native samples; keep physical Frenzy scaling instead of overfitting.",
+    "Pursuit speed is measured only on ground at distance4..22 and forward cosine>=0.8.",
+    "Incoming damage, regeneration and ranged AI are still approximate; replay victory rates are not validated equivalents of server rates."
+  ]
+}

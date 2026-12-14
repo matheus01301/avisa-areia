@@ -1,0 +1,15 @@
+{
+  "version": "1.25.2",
+  "pid": 39452,
+  "checked_at": 1793408747083,
+  "connected": true,
+  "status": "Saque parado: desligado \u00b7 Ilha Pantanal \u00b7 dificuldade: F\u00e1cil",
+  "loop": false,
+  "raiding": false,
+  "attentionPaused": false,
+  "island": "Ilha Pantanal",
+  "difficulty": "facil",
+  "live_entry_verified": false,
+  "live_cycle_verified": false,
+  "interruption": "Rejoin canceled after RankUP by physical Minecraft input; no automatic retry while waiting for user clarification."
+}

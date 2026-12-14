@@ -1,0 +1,41 @@
+{
+  "version": "1.19.0",
+  "baseline": {
+    "rounds": 6,
+    "deaths": 2,
+    "death_rate": 0.3333333333333333,
+    "completed": 4,
+    "completion_rate": 0.6666666666666666,
+    "alive_at_timeout": 0,
+    "mean_min_health": 4.256667083333333,
+    "mean_completion_seconds": 59.925000000000004,
+    "kills": 239,
+    "ability_uses": 0
+  },
+  "candidate": {
+    "rounds": 12,
+    "deaths": 0,
+    "death_rate": 0.0,
+    "completed": 11,
+    "completion_rate": 0.9166666666666666,
+    "alive_at_timeout": 1,
+    "mean_min_health": 9.3566676,
+    "mean_completion_seconds": 48.5,
+    "kills": 569,
+    "ability_uses": 106
+  },
+  "model": {
+    "mobs": 48,
+    "layouts": 3,
+    "armor": "iron",
+    "natural_regeneration": false,
+    "ability_damage_bonus": 3,
+    "ability_seconds": 3,
+    "time_limit_seconds": 70
+  },
+  "interpretation": "Local model comparison; public-server post-update rate not measured yet.",
+  "validation_log": "build/final-validation-1.19.0.log",
+  "sha256": "1EF118C8751BB17C9B4F694CD414716CF0748A8472EA60EFFEBC6ECEF0902339",
+  "java_tests": 48,
+  "python_tests": 10
+}

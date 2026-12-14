@@ -1,0 +1,21 @@
+{
+  "version": "1.15.0",
+  "date": "2026-10-28",
+  "source_log": "build/loop-test-1.15.0.log",
+  "validation": "build and focused loop Minecraft gametest",
+  "java_tests": 35,
+  "python_tests": 9,
+  "loop": {
+    "rewards": 3,
+    "spawn_commands": 3,
+    "saque_entries": 4,
+    "mosaic_slots": 9,
+    "city_center_slot": 10,
+    "crew_start_slot": 16,
+    "native_protocol_reconfiguration": true,
+    "listener_replacement_accepted": true,
+    "h_resumes_city": true,
+    "h_resumes_crew": true,
+    "unknown_menu_no_click": true
+  }
+}

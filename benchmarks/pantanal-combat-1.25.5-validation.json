@@ -1,0 +1,20 @@
+{
+  "version_prepared": "1.25.5",
+  "java_tests": 84,
+  "python_tests": 17,
+  "logs": [
+    "build/pantanal-entry-1.25.5.log",
+    "build/pantanal-speed-final-1.25.5.log",
+    "build/pantanal-final-build-1.25.5.log"
+  ],
+  "jar_sha256": "6D95D35127639E83AAC402E445114E580F94CAA5D9C21E712F289113E5C47B1F",
+  "native_replay_rounds": 4,
+  "native_clears": 0,
+  "speed_validation": "benchmarks/pantanal-speed-validation.json",
+  "changes": [
+    "Pursuit motion calibrated against actual ground displacement, separately from attribute values.",
+    "Displayed NPC health used for Pantanal target priority, learned damage per hit; removed incorrect vanilla immunity assumption.",
+    "Frenzy/Freeze challenge completion clears active reaction after observed 8/8 or HUD removal."
+  ],
+  "limits": "No claim of improved survival rate. Incoming damage, healing, ranged plugin AI and own damage skill remain approximate. Native 0/4 clears cannot be equated to server outcomes."
+}

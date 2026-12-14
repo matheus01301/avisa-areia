@@ -1,0 +1,21 @@
+{
+  "version": "1.17.0",
+  "date": "2026-10-28",
+  "source_log": "build/loop-test-1.17.0.log",
+  "validation": "build and focused loop Minecraft gametest",
+  "java_tests": 44,
+  "python_tests": 9,
+  "default_difficulty": "dificil",
+  "available": [
+    "facil",
+    "normal",
+    "dificil",
+    "impossivel"
+  ],
+  "hard_verified_before_each_start": true,
+  "hard_runs": 4,
+  "other_options_verified": true,
+  "wrong_confirmation_prevented_start": true,
+  "resumed_difficulty_menu": true,
+  "config": "config/saqueauto.properties"
+}

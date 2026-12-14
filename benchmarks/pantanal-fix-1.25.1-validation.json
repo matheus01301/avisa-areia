@@ -1,0 +1,10 @@
+{
+  "version_prepared": "1.25.1",
+  "java_tests": 77,
+  "python_tests": 17,
+  "native_checks": {
+    "pantanal-fix-validation-1.25.1.log": 4,
+    "pantanal-navigation-regression-1.25.1.log": 17
+  },
+  "jar_sha256": "5BFDF285C0689D0CA12CCE69B85FFCDDCC0D2883B2BA9781E61B469FBF44BDBB"
+}

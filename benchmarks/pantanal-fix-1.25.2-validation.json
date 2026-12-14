@@ -1,0 +1,12 @@
+{
+  "version_prepared": "1.25.2",
+  "java_tests": 77,
+  "python_tests": 17,
+  "native_checks": {
+    "pantanal-real-entry-fixed-1.25.2.log": 7,
+    "pantanal-cycle-1.25.2.log": 4,
+    "pantanal-navigation-1.25.2.log": 17
+  },
+  "jar_sha256": "4D2239E989E40C9092AA37A015406C20350A5DC8B1AEF064FD51FCDBD883D15A",
+  "entry_fixture": "Recorded platform geometry; lower floor reconstructed at Y=46; live confirmation pending."
+}

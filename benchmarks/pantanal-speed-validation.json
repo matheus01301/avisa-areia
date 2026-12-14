@@ -1,0 +1,103 @@
+{
+  "rows": [
+    {
+      "variant_and_mode": "('[N\u00edvel 1] Grumete', 'normal')",
+      "real_p90_blocks_s": 4.417510639449105,
+      "native_p90_blocks_s": 4.403483181203024,
+      "relative_error": -0.003175421496626196,
+      "real_samples": 678,
+      "native_samples": 30
+    },
+    {
+      "variant_and_mode": "('[N\u00edvel 1] Praga do Por\u00e3o do Pantanal', 'normal')",
+      "real_p90_blocks_s": 6.069793561161868,
+      "native_p90_blocks_s": 5.975765862765591,
+      "relative_error": -0.015491086714698343,
+      "real_samples": 2397,
+      "native_samples": 119
+    },
+    {
+      "variant_and_mode": "('[N\u00edvel 1] Devorador do Pantanal', 'normal')",
+      "real_p90_blocks_s": 4.060687728688803,
+      "native_p90_blocks_s": 4.06005862311147,
+      "relative_error": -0.0001549258695489053,
+      "real_samples": 4162,
+      "native_samples": 180
+    },
+    {
+      "variant_and_mode": "('[N\u00edvel 1] Cors\u00e1rio da Areia do Pantanal', 'normal')",
+      "real_p90_blocks_s": 3.289243458058515,
+      "native_p90_blocks_s": 3.328450381551793,
+      "relative_error": 0.01191973898959131,
+      "real_samples": 5270,
+      "native_samples": 201
+    },
+    {
+      "variant_and_mode": "('[N\u00edvel 1] Marujo Recruta do Pantanal', 'normal')",
+      "real_p90_blocks_s": 3.7293297822537803,
+      "native_p90_blocks_s": 3.7293297822537803,
+      "relative_error": 0.0,
+      "real_samples": 8748,
+      "native_samples": 378
+    },
+    {
+      "variant_and_mode": "('[N\u00edvel 1] Arpoador', 'normal')",
+      "real_p90_blocks_s": 3.9737131485602406,
+      "native_p90_blocks_s": 3.994847151028506,
+      "relative_error": 0.005318451956181747,
+      "real_samples": 341,
+      "native_samples": 32
+    },
+    {
+      "variant_and_mode": "('[N\u00edvel 1] Cors\u00e1rio da Areia do Pantanal', 'frenzy')",
+      "real_p90_blocks_s": 5.138834658614396,
+      "native_p90_blocks_s": 5.110441260608906,
+      "relative_error": -0.005525260081659433,
+      "real_samples": 1713,
+      "native_samples": 88
+    },
+    {
+      "variant_and_mode": "('[N\u00edvel 1] Devorador do Pantanal', 'frenzy')",
+      "real_p90_blocks_s": 6.295687127745717,
+      "native_p90_blocks_s": 5.971424936156009,
+      "relative_error": -0.05150544889066244,
+      "real_samples": 1407,
+      "native_samples": 68
+    },
+    {
+      "variant_and_mode": "('[N\u00edvel 1] Marujo Recruta do Pantanal', 'frenzy')",
+      "real_p90_blocks_s": 5.815921086581559,
+      "native_p90_blocks_s": 5.715840580726821,
+      "relative_error": -0.017208023349154944,
+      "real_samples": 3040,
+      "native_samples": 170
+    },
+    {
+      "variant_and_mode": "('[N\u00edvel 1] Praga do Por\u00e3o do Pantanal', 'frenzy')",
+      "real_p90_blocks_s": 8.895227084023457,
+      "native_p90_blocks_s": 8.532283575533667,
+      "relative_error": -0.04080205092702649,
+      "real_samples": 890,
+      "native_samples": 54
+    },
+    {
+      "variant_and_mode": "('[N\u00edvel 1] Grumete', 'frenzy')",
+      "real_p90_blocks_s": 7.269788595959524,
+      "native_p90_blocks_s": 5.7244523704676995,
+      "relative_error": -0.21256962359960596,
+      "real_samples": 225,
+      "native_samples": 8
+    },
+    {
+      "variant_and_mode": "('[N\u00edvel 1] Arpoador', 'frenzy')",
+      "real_p90_blocks_s": 5.277385019166331,
+      "native_p90_blocks_s": 5.541517139304821,
+      "relative_error": 0.05004981049880164,
+      "real_samples": 70,
+      "native_samples": 11
+    }
+  ],
+  "roster": "Native test asserts exact recorded mob count before every round; previous dead entities are discarded before reusing tags.",
+  "log": "build/pantanal-speed-final-1.25.5.log",
+  "combat_outcomes": "0/4 cleared in this approximate damage/healing model; not evidence of real server success or failure rates."
+}

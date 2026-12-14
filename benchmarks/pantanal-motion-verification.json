@@ -1,0 +1,155 @@
+{
+  "real": {
+    "('[N\u00edvel 1] Grumete', 'normal')": {
+      "n": 678,
+      "p90": 4.417510639449105
+    },
+    "('[N\u00edvel 1] Praga do Por\u00e3o do Pantanal', 'normal')": {
+      "n": 2397,
+      "p90": 6.069793561161868
+    },
+    "('[N\u00edvel 1] Devorador do Pantanal', 'normal')": {
+      "n": 4162,
+      "p90": 4.060687728688803
+    },
+    "('[N\u00edvel 1] Cors\u00e1rio da Areia do Pantanal', 'normal')": {
+      "n": 5270,
+      "p90": 3.289243458058515
+    },
+    "('[N\u00edvel 1] Marujo Recruta do Pantanal', 'normal')": {
+      "n": 8748,
+      "p90": 3.7293297822537803
+    },
+    "('[N\u00edvel 1] Arpoador', 'normal')": {
+      "n": 341,
+      "p90": 3.9737131485602406
+    },
+    "('[N\u00edvel 1] Cors\u00e1rio da Areia do Pantanal', 'frenzy')": {
+      "n": 1713,
+      "p90": 5.138834658614396
+    },
+    "('[N\u00edvel 1] Devorador do Pantanal', 'frenzy')": {
+      "n": 1407,
+      "p90": 6.295687127745717
+    },
+    "('[N\u00edvel 1] Marujo Recruta do Pantanal', 'frenzy')": {
+      "n": 3040,
+      "p90": 5.815921086581559
+    },
+    "('[N\u00edvel 1] Praga do Por\u00e3o do Pantanal', 'frenzy')": {
+      "n": 890,
+      "p90": 8.895227084023457
+    },
+    "('[N\u00edvel 1] Grumete', 'frenzy')": {
+      "n": 225,
+      "p90": 7.269788595959524
+    },
+    "('[N\u00edvel 1] Arpoador', 'frenzy')": {
+      "n": 70,
+      "p90": 5.277385019166331
+    }
+  },
+  "native": {
+    "('[N\u00edvel 1] Devorador do Pantanal', 'normal')": {
+      "n": 180,
+      "p90": 4.06005862311147
+    },
+    "('[N\u00edvel 1] Marujo Recruta do Pantanal', 'normal')": {
+      "n": 378,
+      "p90": 3.7293297822537803
+    },
+    "('[N\u00edvel 1] Praga do Por\u00e3o do Pantanal', 'normal')": {
+      "n": 119,
+      "p90": 5.975765862765591
+    },
+    "('[N\u00edvel 1] Cors\u00e1rio da Areia do Pantanal', 'normal')": {
+      "n": 201,
+      "p90": 3.328450381551793
+    },
+    "('[N\u00edvel 1] Grumete', 'normal')": {
+      "n": 30,
+      "p90": 4.403483181203024
+    },
+    "('[N\u00edvel 1] Arpoador', 'normal')": {
+      "n": 32,
+      "p90": 3.994847151028506
+    },
+    "('[N\u00edvel 1] Cors\u00e1rio da Areia do Pantanal', 'frenzy')": {
+      "n": 88,
+      "p90": 5.110441260608906
+    },
+    "('[N\u00edvel 1] Praga do Por\u00e3o do Pantanal', 'frenzy')": {
+      "n": 54,
+      "p90": 8.532283575533667
+    },
+    "('[N\u00edvel 1] Marujo Recruta do Pantanal', 'frenzy')": {
+      "n": 170,
+      "p90": 5.715840580726821
+    },
+    "('[N\u00edvel 1] Devorador do Pantanal', 'frenzy')": {
+      "n": 68,
+      "p90": 5.971424936156009
+    },
+    "('[N\u00edvel 1] Arpoador', 'frenzy')": {
+      "n": 11,
+      "p90": 5.541517139304821
+    },
+    "('[N\u00edvel 1] Grumete', 'frenzy')": {
+      "n": 8,
+      "p90": 5.7244523704676995
+    }
+  },
+  "applied_gains": {
+    "[N\u00edvel 1] Arpoador": {
+      "normal": 0.9,
+      "frenzyExtra": 1.0
+    },
+    "[N\u00edvel 1] Cors\u00e1rio da Areia do Pantanal": {
+      "normal": 1.1,
+      "frenzyExtra": 1.0
+    },
+    "[N\u00edvel 1] Devorador do Pantanal": {
+      "normal": 1.1,
+      "frenzyExtra": 1.0
+    },
+    "[N\u00edvel 1] Grumete": {
+      "normal": 1.1,
+      "frenzyExtra": 1.0
+    },
+    "[N\u00edvel 1] Marujo Recruta do Pantanal": {
+      "normal": 1.1,
+      "frenzyExtra": 1.0
+    },
+    "[N\u00edvel 1] Praga do Por\u00e3o do Pantanal": {
+      "normal": 1.1,
+      "frenzyExtra": 1.0
+    }
+  },
+  "suggested_gains": {
+    "[N\u00edvel 1] Arpoador": {
+      "normal": 0.8976162010069526,
+      "frenzyExtra": 0.9784685620900103
+    },
+    "[N\u00edvel 1] Cors\u00e1rio da Areia do Pantanal": {
+      "normal": 1.0935021754755678,
+      "frenzyExtra": 1.0087328302166112
+    },
+    "[N\u00edvel 1] Devorador do Pantanal": {
+      "normal": 1.1000852191303658,
+      "frenzyExtra": 1.0267127033613206
+    },
+    "[N\u00edvel 1] Grumete": {
+      "normal": 1.1017506522221965,
+      "frenzyExtra": 1.1251315077839419
+    },
+    "[N\u00edvel 1] Marujo Recruta do Pantanal": {
+      "normal": 1.1,
+      "frenzyExtra": 1.0087166719198066
+    },
+    "[N\u00edvel 1] Praga do Por\u00e3o do Pantanal": {
+      "normal": 1.1086203823133691,
+      "frenzyExtra": 1.013107908265489
+    }
+  },
+  "method": "p90 ground pursuit, distance4..22, dy<=.15, forward cosine>=.8; excludes obvious impulses; goal correction uses square root of measured speed ratio"
+}

@@ -1,0 +1,42 @@
+{
+  "version": "1.14.0",
+  "date": "2026-10-28",
+  "source_log": "build/full-test-1.14.0.log",
+  "validation": "full build and Minecraft client gametests",
+  "java_tests": 32,
+  "python_tests": 9,
+  "loop": {
+    "rewards": 3,
+    "spawn_commands": 3,
+    "saque_entries": 4,
+    "menus_per_entry": 3,
+    "delayed_server_ack": true,
+    "cross_dimension_spawn": true,
+    "h_stops_in_menu": true,
+    "unknown_menu_no_click": true,
+    "title_subtitle_chat_rewards": true
+  },
+  "straggler_cases": 4,
+  "combat_rounds": [
+    {
+      "round": 0,
+      "kills": 28,
+      "seconds": 21.4,
+      "min_health": 20.0
+    },
+    {
+      "round": 1,
+      "kills": 28,
+      "seconds": 24.4,
+      "min_health": 20.0
+    },
+    {
+      "round": 2,
+      "kills": 28,
+      "seconds": 26.0,
+      "min_health": 19.0
+    }
+  ],
+  "reward_history_file": "avisa-areia/recompensas-saque.json",
+  "legacy_imported_rewards": 0
+}

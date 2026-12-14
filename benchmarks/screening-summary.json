@@ -1,0 +1,127 @@
+{
+  "profiles": {
+    "baseline": {
+      "trials": 6,
+      "finds": 2,
+      "success_rate": 0.3333333333333333,
+      "budgeted_mean_seconds": 17.483333333333334,
+      "budgeted_score_per_minute": 1.1439466158245948,
+      "effective_seconds_per_find": 52.45,
+      "active_score_per_minute": 1.1439466158245948,
+      "successful_mean_seconds": 12.45,
+      "successful_median_seconds": 12.45,
+      "successful_p90_seconds": 13.57,
+      "failures": [
+        "timeout",
+        "timeout",
+        "timeout",
+        "timeout"
+      ]
+    },
+    "narrow": {
+      "trials": 6,
+      "finds": 3,
+      "success_rate": 0.5,
+      "budgeted_mean_seconds": 16.3,
+      "budgeted_score_per_minute": 1.8404907975460123,
+      "effective_seconds_per_find": 32.6,
+      "active_score_per_minute": 1.8404907975460123,
+      "successful_mean_seconds": 12.600000000000001,
+      "successful_median_seconds": 13.55,
+      "successful_p90_seconds": 16.19,
+      "failures": [
+        "timeout",
+        "timeout",
+        "timeout"
+      ]
+    },
+    "balanced": {
+      "trials": 6,
+      "finds": 2,
+      "success_rate": 0.3333333333333333,
+      "budgeted_mean_seconds": 17.066666666666666,
+      "budgeted_score_per_minute": 1.171875,
+      "effective_seconds_per_find": 51.2,
+      "active_score_per_minute": 1.171875,
+      "successful_mean_seconds": 11.2,
+      "successful_median_seconds": 11.2,
+      "successful_p90_seconds": 13.16,
+      "failures": [
+        "timeout",
+        "timeout",
+        "timeout",
+        "timeout"
+      ]
+    },
+    "wide": {
+      "trials": 6,
+      "finds": 2,
+      "success_rate": 0.3333333333333333,
+      "budgeted_mean_seconds": 17.05,
+      "budgeted_score_per_minute": 1.1730205278592376,
+      "effective_seconds_per_find": 51.15,
+      "active_score_per_minute": 1.1730205278592376,
+      "successful_mean_seconds": 11.15,
+      "successful_median_seconds": 11.15,
+      "successful_p90_seconds": 12.95,
+      "failures": [
+        "timeout",
+        "timeout",
+        "timeout",
+        "timeout"
+      ]
+    },
+    "weave": {
+      "trials": 6,
+      "finds": 3,
+      "success_rate": 0.5,
+      "budgeted_mean_seconds": 17.191666666666666,
+      "budgeted_score_per_minute": 1.74503150751333,
+      "effective_seconds_per_find": 34.38333333333333,
+      "active_score_per_minute": 1.74503150751333,
+      "successful_mean_seconds": 14.383333333333333,
+      "successful_median_seconds": 12.95,
+      "successful_p90_seconds": 18.31,
+      "failures": [
+        "timeout",
+        "timeout",
+        "timeout"
+      ]
+    }
+  },
+  "paired_against_baseline": {
+    "narrow": {
+      "paired_trials": 6,
+      "mean_cost_delta_seconds": -1.183333333333333,
+      "bootstrap_95_percent_interval": null,
+      "faster_seeds": 3,
+      "slower_seeds": 0,
+      "tied_seeds": 3
+    },
+    "balanced": {
+      "paired_trials": 6,
+      "mean_cost_delta_seconds": -0.4166666666666667,
+      "bootstrap_95_percent_interval": null,
+      "faster_seeds": 2,
+      "slower_seeds": 0,
+      "tied_seeds": 4
+    },
+    "wide": {
+      "paired_trials": 6,
+      "mean_cost_delta_seconds": -0.4333333333333333,
+      "bootstrap_95_percent_interval": null,
+      "faster_seeds": 1,
+      "slower_seeds": 1,
+      "tied_seeds": 4
+    },
+    "weave": {
+      "paired_trials": 6,
+      "mean_cost_delta_seconds": -0.29166666666666696,
+      "bootstrap_95_percent_interval": null,
+      "faster_seeds": 3,
+      "slower_seeds": 0,
+      "tied_seeds": 3
+    }
+  },
+  "method": "Mesmas posições ocultas por semente; ordem alternada. O custo de uma rodada sem areia é o limite completo de tempo, mesmo se o controlador parar antes. Intervalo bootstrap pareado descritivo somente a partir de 20 pares; a confirmação usa sementes novas."
+}

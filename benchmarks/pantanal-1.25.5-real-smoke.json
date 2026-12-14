@@ -1,0 +1,83 @@
+{
+  "profiles": [
+    {
+      "instance": "1.21",
+      "version": "1.25.5",
+      "player": "",
+      "pid": 2840,
+      "connected": false,
+      "loop": true,
+      "status": "Saque: voltando ao spawn \u00b7 H para parar \u00b7 Ilha Pantanal \u00b7 dificuldade: F\u00e1cil"
+    },
+    {
+      "instance": "Avisa_Areia_1.21.11",
+      "version": "1.25.5",
+      "player": "snoogay123",
+      "pid": 4808,
+      "connected": true,
+      "loop": false,
+      "status": "Saque parado: desligado \u00b7 Ilha Kraken \u00b7 dificuldade: Dif\u00edcil"
+    }
+  ],
+  "completed_outcomes": [
+    {
+      "episode": 1793456262621,
+      "result": "derrota",
+      "reason": "resultado enviado pelo servidor",
+      "durationMillis": 19434,
+      "minHealth": 0.761576,
+      "maxMobs": 32,
+      "abilities": 1,
+      "attacks": 30,
+      "chargedAttacks": 30,
+      "difficulty": "facil",
+      "version": "1.25.5",
+      "waveEffect": "efeito: frenesi"
+    },
+    {
+      "episode": 1793456292617,
+      "result": "recompensa",
+      "reason": "ba\u00fa sem recompensa; primeira \u00e1rea conclu\u00edda",
+      "durationMillis": 78873,
+      "minHealth": 11.884522,
+      "maxMobs": 32,
+      "abilities": 3,
+      "attacks": 65,
+      "chargedAttacks": 65,
+      "difficulty": "facil",
+      "version": "1.25.5",
+      "waveEffect": "efeito de sorte: ventos favoraveis"
+    },
+    {
+      "episode": 1793456381622,
+      "result": "recompensa",
+      "reason": "recompensa confirmada; primeira \u00e1rea conclu\u00edda",
+      "durationMillis": 47172,
+      "minHealth": 6.1586056,
+      "maxMobs": 31,
+      "abilities": 4,
+      "attacks": 59,
+      "chargedAttacks": 59,
+      "difficulty": "facil",
+      "version": "1.25.5",
+      "waveEffect": "nenhum"
+    },
+    {
+      "episode": 1793456439670,
+      "result": "recompensa",
+      "reason": "recompensa confirmada; primeira \u00e1rea conclu\u00edda",
+      "durationMillis": 43572,
+      "minHealth": 14.030905,
+      "maxMobs": 32,
+      "abilities": 4,
+      "attacks": 61,
+      "chargedAttacks": 61,
+      "difficulty": "facil",
+      "version": "1.25.5",
+      "waveEffect": "nenhum"
+    }
+  ],
+  "interpretation": "Functional check only; too few rounds to estimate survival improvement. The observed Frenzy round still ended in defeat.",
+  "observation": "build/raid-observation/20261031-111818",
+  "speed_report": "benchmarks/pantanal-speed-validation.json"
+}

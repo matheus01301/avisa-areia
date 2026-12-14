@@ -1,0 +1,5 @@
+stage,profile,seed,scenario,reveal_radius,column_one_in,aoe,hidden_veins,success,ticks,seconds,cost_seconds,breaks,removed,revealed,advance,reason
+pilot,baseline,71000,0,1,192,true,33,false,160,8.000,8.000,93,102,0,22.200,timeout
+pilot,narrow,71000,0,1,192,true,33,false,160,8.000,8.000,80,93,0,25.129,timeout
+pilot,narrow,71001,1,2,320,false,14,false,160,8.000,8.000,104,0,0,23.001,timeout
+pilot,baseline,71001,1,2,320,false,14,false,160,8.000,8.000,93,0,0,16.910,timeout

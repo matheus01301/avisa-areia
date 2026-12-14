@@ -1,0 +1,100 @@
+{
+  "version": "1.20.0",
+  "passed": true,
+  "java_tests": 51,
+  "launch_recoveries": 3,
+  "mortality_improved": false,
+  "combat_no_regression": true,
+  "baseline": {
+    "rounds": 6,
+    "deaths": 4,
+    "completed": 2,
+    "kills": 126,
+    "mean_min_health": 3.0900003333333337,
+    "mean_completion_seconds": 58.0,
+    "alive_incomplete": 0
+  },
+  "candidate": {
+    "rounds": 6,
+    "deaths": 4,
+    "completed": 2,
+    "kills": 148,
+    "mean_min_health": 3.180000266666667,
+    "mean_completion_seconds": 59.4,
+    "alive_incomplete": 0
+  },
+  "baseline_effects": {
+    "CONGELAMENTO": {
+      "rounds": 2,
+      "deaths": 2,
+      "completed": 0,
+      "kills": 26,
+      "mean_min_health": 0.0,
+      "mean_completion_seconds": 0.0,
+      "alive_incomplete": 0
+    },
+    "FRENESI": {
+      "rounds": 2,
+      "deaths": 2,
+      "completed": 0,
+      "kills": 4,
+      "mean_min_health": 0.0,
+      "mean_completion_seconds": 0.0,
+      "alive_incomplete": 0
+    },
+    "nenhum": {
+      "rounds": 2,
+      "deaths": 0,
+      "completed": 2,
+      "kills": 96,
+      "mean_min_health": 9.270001,
+      "mean_completion_seconds": 58.0,
+      "alive_incomplete": 0
+    }
+  },
+  "candidate_effects": {
+    "CONGELAMENTO": {
+      "rounds": 2,
+      "deaths": 2,
+      "completed": 0,
+      "kills": 38,
+      "mean_min_health": 0.0,
+      "mean_completion_seconds": 0.0,
+      "alive_incomplete": 0
+    },
+    "FRENESI": {
+      "rounds": 2,
+      "deaths": 2,
+      "completed": 0,
+      "kills": 14,
+      "mean_min_health": 0.0,
+      "mean_completion_seconds": 0.0,
+      "alive_incomplete": 0
+    },
+    "nenhum": {
+      "rounds": 2,
+      "deaths": 0,
+      "completed": 2,
+      "kills": 96,
+      "mean_min_health": 9.540000800000001,
+      "mean_completion_seconds": 59.4,
+      "alive_incomplete": 0
+    }
+  },
+  "sha256": "837A1A15863B21E20052C95E33E2DF677F4D5916D043180227CE50BDAC76694A",
+  "model": {
+    "mobs": 48,
+    "attack_speed": 3.2,
+    "rounds_per_effect": 2,
+    "frenzy_speed_multiplier": 1.25,
+    "frenzy_damage_multiplier": 1.25,
+    "slowness_increases_every_ticks": 200,
+    "natural_regeneration": false,
+    "limit_seconds": 70
+  },
+  "validation_logs": [
+    "build/final-validation-1.20.0.log",
+    "build/waves-1.20.0-final.log"
+  ],
+  "limitations": "Local approximation without the server plugin. Attack speed and messages were observed; damage multiplier and ability strength are modeled. Two repetitions per effect do not establish real-server mortality."
+}

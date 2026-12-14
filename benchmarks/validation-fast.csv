@@ -1,0 +1,49 @@
+stage,profile,width,period,weave,seed,scenario,reveal_radius,column_one_in,aoe,hidden_veins,success,ticks,seconds,cost_seconds,breaks,removed,revealed,advance,wall_seconds,reason
+validation-fast,baseline,42.0,1.800,0.0,93000,0,1,192,true,27,true,49,2.450,2.450,20,26,2,5.671,2.455,areia encontrada em 13; 65; 3
+validation-fast,fast,42.0,1.200,0.0,93000,0,1,192,true,27,true,58,2.900,2.900,23,24,2,6.577,2.907,areia encontrada em 13; 65; 3
+validation-fast,fast,42.0,1.200,0.0,93001,1,1,320,true,18,true,59,2.950,2.950,24,13,1,6.998,2.941,areia encontrada em 13; 66; 2
+validation-fast,baseline,42.0,1.800,0.0,93001,1,1,320,true,18,true,81,4.050,4.050,41,11,1,9.200,4.047,areia encontrada em 13; 66; 2
+validation-fast,baseline,42.0,1.800,0.0,93002,2,1,512,false,16,true,64,3.200,3.200,46,0,1,10.456,3.188,areia encontrada em 15; 64; -3
+validation-fast,fast,42.0,1.200,0.0,93002,2,1,512,false,16,false,600,30.000,30.000,514,0,0,86.719,29.995,timeout
+validation-fast,fast,42.0,1.200,0.0,93003,3,2,192,false,19,true,17,0.850,0.850,7,0,2,3.161,0.855,areia encontrada em 11; 66; -2
+validation-fast,baseline,42.0,1.800,0.0,93003,3,2,192,false,19,true,23,1.150,1.150,10,0,2,3.200,1.140,areia encontrada em 11; 66; -2
+validation-fast,baseline,42.0,1.800,0.0,93004,4,2,320,true,13,true,276,13.800,13.800,211,113,1,39.413,13.807,areia encontrada em 47; 66; -3
+validation-fast,fast,42.0,1.200,0.0,93004,4,2,320,true,13,true,311,15.550,15.550,214,167,1,40.703,15.550,areia encontrada em 47; 66; -3
+validation-fast,fast,42.0,1.200,0.0,93005,5,2,512,true,11,true,123,6.150,6.150,97,150,1,23.995,6.142,areia encontrada em 31; 65; -3
+validation-fast,baseline,42.0,1.800,0.0,93005,5,2,512,true,11,true,132,6.600,6.600,91,165,1,23.477,6.602,areia encontrada em 31; 65; -3
+validation-fast,baseline,42.0,1.800,0.0,93006,6,1,192,false,28,true,179,8.950,8.950,140,0,2,25.958,8.944,areia encontrada em 32; 65; -2
+validation-fast,fast,42.0,1.200,0.0,93006,6,1,192,false,28,true,197,9.850,9.850,157,0,2,25.200,9.846,areia encontrada em 32; 65; -2
+validation-fast,fast,42.0,1.200,0.0,93007,7,1,320,false,21,true,284,14.200,14.200,230,0,1,36.968,14.203,areia encontrada em 43; 66; 2
+validation-fast,baseline,42.0,1.800,0.0,93007,7,1,320,false,21,true,209,10.450,10.450,139,0,1,23.671,10.463,areia encontrada em 29; 65; -3
+validation-fast,baseline,42.0,1.800,0.0,93008,8,1,512,true,10,true,41,2.050,2.050,25,0,1,6.200,2.048,areia encontrada em 13; 66; -1
+validation-fast,fast,42.0,1.200,0.0,93008,8,1,512,true,10,true,95,4.750,4.750,45,24,1,9.449,4.748,areia encontrada em 13; 66; -1
+validation-fast,fast,42.0,1.200,0.0,93009,9,2,192,true,31,true,19,0.950,0.950,5,32,1,3.572,0.958,areia encontrada em 12; 67; -3
+validation-fast,baseline,42.0,1.800,0.0,93009,9,2,192,true,31,true,26,1.300,1.300,11,28,1,5.009,1.308,areia encontrada em 12; 67; -3
+validation-fast,baseline,42.0,1.800,0.0,93010,10,2,320,false,15,true,319,15.950,15.950,225,0,1,38.075,15.946,areia encontrada em 44; 67; -3
+validation-fast,fast,42.0,1.200,0.0,93010,10,2,320,false,15,true,528,26.400,26.400,429,0,1,68.611,26.405,areia encontrada em 75; 66; 2
+validation-fast,fast,42.0,1.200,0.0,93011,11,2,512,false,8,false,600,30.000,30.000,478,0,0,75.794,29.994,timeout
+validation-fast,baseline,42.0,1.800,0.0,93011,11,2,512,false,8,false,600,30.000,30.000,378,0,0,59.596,29.987,timeout
+validation-fast,baseline,42.0,1.800,0.0,93012,0,1,192,true,36,true,72,3.600,3.600,31,0,1,7.154,3.605,areia encontrada em 11; 66; 1
+validation-fast,fast,42.0,1.200,0.0,93012,0,1,192,true,36,true,55,2.750,2.750,26,16,1,6.129,2.757,areia encontrada em 11; 66; 1
+validation-fast,fast,42.0,1.200,0.0,93013,1,1,320,true,15,true,278,13.900,13.900,181,205,1,38.786,13.902,areia encontrada em 44; 64; 2
+validation-fast,baseline,42.0,1.800,0.0,93013,1,1,320,true,15,true,264,13.200,13.200,174,175,1,38.676,13.199,areia encontrada em 44; 64; 2
+validation-fast,baseline,42.0,1.800,0.0,93014,2,1,512,false,10,false,600,30.000,30.000,446,0,0,78.602,30.224,timeout
+validation-fast,fast,42.0,1.200,0.0,93014,2,1,512,false,10,false,600,30.000,30.000,495,0,0,82.736,30.001,timeout
+validation-fast,fast,42.0,1.200,0.0,93015,3,2,192,false,24,true,183,9.150,9.150,138,0,2,24.140,9.150,areia encontrada em 30; 66; 4
+validation-fast,baseline,42.0,1.800,0.0,93015,3,2,192,false,24,true,228,11.400,11.400,134,0,2,24.699,11.394,areia encontrada em 30; 66; 4
+validation-fast,baseline,42.0,1.800,0.0,93016,4,2,320,true,17,true,470,23.500,23.500,306,237,1,69.200,23.500,areia encontrada em 76; 65; 0
+validation-fast,fast,42.0,1.200,0.0,93016,4,2,320,true,17,true,449,22.450,22.450,341,265,1,68.200,22.451,areia encontrada em 76; 65; 0
+validation-fast,fast,42.0,1.200,0.0,93017,5,2,512,true,13,true,64,3.200,3.200,26,44,1,8.200,3.198,areia encontrada em 16; 67; 3
+validation-fast,baseline,42.0,1.800,0.0,93017,5,2,512,true,13,true,76,3.800,3.800,44,77,1,12.389,3.800,areia encontrada em 16; 67; 3
+validation-fast,baseline,42.0,1.800,0.0,93018,6,1,192,false,29,false,600,30.000,30.000,422,0,0,69.757,29.999,timeout
+validation-fast,fast,42.0,1.200,0.0,93018,6,1,192,false,29,false,600,30.000,30.000,484,0,0,79.989,29.999,timeout
+validation-fast,fast,42.0,1.200,0.0,93019,7,1,320,false,20,true,525,26.250,26.250,428,0,1,68.020,26.250,areia encontrada em 72; 66; 1
+validation-fast,baseline,42.0,1.800,0.0,93019,7,1,320,false,20,false,600,30.000,30.000,395,0,0,59.834,29.999,timeout
+validation-fast,baseline,42.0,1.800,0.0,93020,8,1,512,true,10,false,600,30.000,30.000,376,488,0,87.353,29.999,timeout
+validation-fast,fast,42.0,1.200,0.0,93020,8,1,512,true,10,false,600,30.000,30.000,400,480,0,92.754,30.002,timeout
+validation-fast,fast,42.0,1.200,0.0,93021,9,2,192,true,20,true,322,16.100,16.100,217,304,2,49.616,16.101,areia encontrada em 57; 65; 0
+validation-fast,baseline,42.0,1.800,0.0,93021,9,2,192,true,20,true,340,17.000,17.000,226,220,2,49.297,17.000,areia encontrada em 57; 65; 0
+validation-fast,baseline,42.0,1.800,0.0,93022,10,2,320,false,21,true,166,8.300,8.300,101,0,1,17.964,8.301,areia encontrada em 24; 64; -1
+validation-fast,fast,42.0,1.200,0.0,93022,10,2,320,false,21,true,126,6.300,6.300,92,0,1,16.200,6.301,areia encontrada em 24; 64; -1
+validation-fast,fast,42.0,1.200,0.0,93023,11,2,512,false,16,true,214,10.700,10.700,158,0,1,27.542,10.700,areia encontrada em 33; 67; 0
+validation-fast,baseline,42.0,1.800,0.0,93023,11,2,512,false,16,true,269,13.450,13.450,172,0,1,26.910,13.455,areia encontrada em 33; 67; 0

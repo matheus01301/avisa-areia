@@ -1,0 +1,394 @@
+{
+  "version": "1.19.0",
+  "version_source": "installed jar and observation session",
+  "captured_at": "2026-10-28T22:56:30.818832",
+  "episodes": 38,
+  "outcomes": {
+    "recompensa": 28,
+    "derrota": 9,
+    "interrompida": 1
+  },
+  "episodes_data": [
+    {
+      "episode": 1793236777198,
+      "result": "recompensa",
+      "reason": "recompensa confirmada; primeira área concluída",
+      "durationMillis": 55280,
+      "minHealth": 18.063566,
+      "maxMobs": 47,
+      "abilities": 2,
+      "difficulty": "dificil"
+    },
+    {
+      "episode": 1793236844182,
+      "result": "derrota",
+      "reason": "resultado enviado pelo servidor",
+      "durationMillis": 18445,
+      "minHealth": 0.9284661,
+      "maxMobs": 48,
+      "abilities": 0,
+      "difficulty": "dificil"
+    },
+    {
+      "episode": 1793236874192,
+      "result": "derrota",
+      "reason": "resultado enviado pelo servidor",
+      "durationMillis": 17439,
+      "minHealth": 0.6664571,
+      "maxMobs": 48,
+      "abilities": 0,
+      "difficulty": "dificil"
+    },
+    {
+      "episode": 1793236903195,
+      "result": "recompensa",
+      "reason": "baú sem recompensa; primeira área concluída",
+      "durationMillis": 54134,
+      "minHealth": 6.989014,
+      "maxMobs": 48,
+      "abilities": 3,
+      "difficulty": "dificil"
+    },
+    {
+      "episode": 1793236969187,
+      "result": "recompensa",
+      "reason": "recompensa confirmada; primeira área concluída",
+      "durationMillis": 55030,
+      "minHealth": 15.163258,
+      "maxMobs": 48,
+      "abilities": 2,
+      "difficulty": "dificil"
+    },
+    {
+      "episode": 1793237035738,
+      "result": "recompensa",
+      "reason": "baú sem recompensa; primeira área concluída",
+      "durationMillis": 43754,
+      "minHealth": 14.276502,
+      "maxMobs": 48,
+      "abilities": 3,
+      "difficulty": "dificil"
+    },
+    {
+      "episode": 1793237091187,
+      "result": "recompensa",
+      "reason": "recompensa confirmada; primeira área concluída",
+      "durationMillis": 44541,
+      "minHealth": 14.731109,
+      "maxMobs": 48,
+      "abilities": 3,
+      "difficulty": "dificil"
+    },
+    {
+      "episode": 1793237146936,
+      "result": "recompensa",
+      "reason": "recompensa confirmada; primeira área concluída",
+      "durationMillis": 57156,
+      "minHealth": 1.6526809,
+      "maxMobs": 48,
+      "abilities": 4,
+      "difficulty": "dificil"
+    },
+    {
+      "episode": 1793237215698,
+      "result": "derrota",
+      "reason": "resultado enviado pelo servidor",
+      "durationMillis": 30447,
+      "minHealth": 0.18879335,
+      "maxMobs": 48,
+      "abilities": 3,
+      "difficulty": "dificil"
+    },
+    {
+      "episode": 1793237257939,
+      "result": "recompensa",
+      "reason": "baú sem recompensa; primeira área concluída",
+      "durationMillis": 40835,
+      "minHealth": 16.614334,
+      "maxMobs": 48,
+      "abilities": 3,
+      "difficulty": "dificil"
+    },
+    {
+      "episode": 1793237309936,
+      "result": "derrota",
+      "reason": "resultado enviado pelo servidor",
+      "durationMillis": 16454,
+      "minHealth": 0.6945575,
+      "maxMobs": 48,
+      "abilities": 0,
+      "difficulty": "dificil"
+    },
+    {
+      "episode": 1793237338192,
+      "result": "recompensa",
+      "reason": "baú sem recompensa; primeira área concluída",
+      "durationMillis": 39920,
+      "minHealth": 3.953197,
+      "maxMobs": 48,
+      "abilities": 2,
+      "difficulty": "dificil"
+    },
+    {
+      "episode": 1793237390935,
+      "result": "derrota",
+      "reason": "resultado enviado pelo servidor",
+      "durationMillis": 18445,
+      "minHealth": 0.22361173,
+      "maxMobs": 48,
+      "abilities": 0,
+      "difficulty": "dificil"
+    },
+    {
+      "episode": 1793237421192,
+      "result": "recompensa",
+      "reason": "recompensa confirmada; primeira área concluída",
+      "durationMillis": 45071,
+      "minHealth": 17.170889,
+      "maxMobs": 48,
+      "abilities": 3,
+      "difficulty": "dificil"
+    },
+    {
+      "episode": 1793237478187,
+      "result": "recompensa",
+      "reason": "baú sem recompensa; primeira área concluída",
+      "durationMillis": 46133,
+      "minHealth": 17.22991,
+      "maxMobs": 47,
+      "abilities": 3,
+      "difficulty": "dificil"
+    },
+    {
+      "episode": 1793237535948,
+      "result": "recompensa",
+      "reason": "recompensa confirmada; primeira área concluída",
+      "durationMillis": 63370,
+      "minHealth": 17.737808,
+      "maxMobs": 48,
+      "abilities": 3,
+      "difficulty": "dificil"
+    },
+    {
+      "episode": 1793237611936,
+      "result": "derrota",
+      "reason": "resultado enviado pelo servidor",
+      "durationMillis": 19431,
+      "minHealth": 0.6690336,
+      "maxMobs": 48,
+      "abilities": 0,
+      "difficulty": "dificil"
+    },
+    {
+      "episode": 1793237644947,
+      "result": "derrota",
+      "reason": "resultado enviado pelo servidor",
+      "durationMillis": 20421,
+      "minHealth": 0.21732998,
+      "maxMobs": 48,
+      "abilities": 0,
+      "difficulty": "dificil"
+    },
+    {
+      "episode": 1793237676938,
+      "result": "recompensa",
+      "reason": "recompensa confirmada; primeira área concluída",
+      "durationMillis": 44545,
+      "minHealth": 10.891193,
+      "maxMobs": 48,
+      "abilities": 3,
+      "difficulty": "dificil"
+    },
+    {
+      "episode": 1793237733184,
+      "result": "derrota",
+      "reason": "resultado enviado pelo servidor",
+      "durationMillis": 23435,
+      "minHealth": 0.85650015,
+      "maxMobs": 48,
+      "abilities": 1,
+      "difficulty": "dificil"
+    },
+    {
+      "episode": 1793237767941,
+      "result": "recompensa",
+      "reason": "baú sem recompensa; primeira área concluída",
+      "durationMillis": 59582,
+      "minHealth": 3.1939175,
+      "maxMobs": 47,
+      "abilities": 3,
+      "difficulty": "dificil"
+    },
+    {
+      "episode": 1793237839689,
+      "result": "recompensa",
+      "reason": "baú sem recompensa; primeira área concluída",
+      "durationMillis": 46509,
+      "minHealth": 19.118511,
+      "maxMobs": 48,
+      "abilities": 2,
+      "difficulty": "dificil"
+    },
+    {
+      "episode": 1793237897739,
+      "result": "recompensa",
+      "reason": "recompensa confirmada; primeira área concluída",
+      "durationMillis": 47789,
+      "minHealth": 18.551865,
+      "maxMobs": 48,
+      "abilities": 3,
+      "difficulty": "dificil"
+    },
+    {
+      "episode": 1793237956934,
+      "result": "recompensa",
+      "reason": "recompensa confirmada; primeira área concluída",
+      "durationMillis": 43635,
+      "minHealth": 18.153036,
+      "maxMobs": 48,
+      "abilities": 3,
+      "difficulty": "dificil"
+    },
+    {
+      "episode": 1793238012945,
+      "result": "recompensa",
+      "reason": "baú sem recompensa; primeira área concluída",
+      "durationMillis": 53129,
+      "minHealth": 16.154865,
+      "maxMobs": 48,
+      "abilities": 3,
+      "difficulty": "dificil"
+    },
+    {
+      "episode": 1793238077938,
+      "result": "recompensa",
+      "reason": "recompensa confirmada; primeira área concluída",
+      "durationMillis": 39384,
+      "minHealth": 18.43053,
+      "maxMobs": 47,
+      "abilities": 2,
+      "difficulty": "dificil"
+    },
+    {
+      "episode": 1793238128698,
+      "result": "recompensa",
+      "reason": "recompensa confirmada; primeira área concluída",
+      "durationMillis": 43987,
+      "minHealth": 18.171585,
+      "maxMobs": 48,
+      "abilities": 2,
+      "difficulty": "dificil"
+    },
+    {
+      "episode": 1793238183939,
+      "result": "recompensa",
+      "reason": "baú sem recompensa; primeira área concluída",
+      "durationMillis": 45515,
+      "minHealth": 16.555159,
+      "maxMobs": 48,
+      "abilities": 2,
+      "difficulty": "dificil"
+    },
+    {
+      "episode": 1793238240697,
+      "result": "recompensa",
+      "reason": "baú sem recompensa; primeira área concluída",
+      "durationMillis": 45083,
+      "minHealth": 18.08225,
+      "maxMobs": 48,
+      "abilities": 3,
+      "difficulty": "dificil"
+    },
+    {
+      "episode": 1793238297699,
+      "result": "recompensa",
+      "reason": "baú sem recompensa; primeira área concluída",
+      "durationMillis": 46482,
+      "minHealth": 17.736696,
+      "maxMobs": 48,
+      "abilities": 3,
+      "difficulty": "dificil"
+    },
+    {
+      "episode": 1793238356189,
+      "result": "recompensa",
+      "reason": "baú sem recompensa; primeira área concluída",
+      "durationMillis": 43373,
+      "minHealth": 17.237415,
+      "maxMobs": 48,
+      "abilities": 2,
+      "difficulty": "dificil"
+    },
+    {
+      "episode": 1793238410940,
+      "result": "recompensa",
+      "reason": "recompensa confirmada; primeira área concluída",
+      "durationMillis": 62991,
+      "minHealth": 14.428385,
+      "maxMobs": 48,
+      "abilities": 3,
+      "difficulty": "dificil"
+    },
+    {
+      "episode": 1793238485690,
+      "result": "derrota",
+      "reason": "resultado enviado pelo servidor",
+      "durationMillis": 19451,
+      "minHealth": 0.78472155,
+      "maxMobs": 48,
+      "abilities": 0,
+      "difficulty": "dificil"
+    },
+    {
+      "episode": 1793238517197,
+      "result": "recompensa",
+      "reason": "recompensa confirmada; primeira área concluída",
+      "durationMillis": 43858,
+      "minHealth": 16.316109,
+      "maxMobs": 48,
+      "abilities": 3,
+      "difficulty": "dificil"
+    },
+    {
+      "episode": 1793238576146,
+      "result": "recompensa",
+      "reason": "recompensa confirmada; primeira área concluída",
+      "durationMillis": 74158,
+      "minHealth": 15.45522,
+      "maxMobs": 48,
+      "abilities": 3,
+      "difficulty": "dificil"
+    },
+    {
+      "episode": 1793238662187,
+      "result": "recompensa",
+      "reason": "recompensa confirmada; primeira área concluída",
+      "durationMillis": 42068,
+      "minHealth": 18.339043,
+      "maxMobs": 48,
+      "abilities": 3,
+      "difficulty": "dificil"
+    },
+    {
+      "episode": 1793238715696,
+      "result": "recompensa",
+      "reason": "recompensa confirmada; primeira área concluída",
+      "durationMillis": 49773,
+      "minHealth": 17.543146,
+      "maxMobs": 48,
+      "abilities": 2,
+      "difficulty": "dificil"
+    },
+    {
+      "episode": 1793238776697,
+      "result": "interrompida",
+      "reason": "água, fogo ou queda",
+      "durationMillis": 33801,
+      "minHealth": 14.57706,
+      "maxMobs": 48,
+      "abilities": 3,
+      "difficulty": "dificil"
+    }
+  ],
+  "method": "Unique episode IDs; a final defeat supersedes an earlier interrupted outcome. A defeat is one failed run, not the server-reported number of player deaths."
+}

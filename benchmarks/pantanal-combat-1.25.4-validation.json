@@ -1,0 +1,11 @@
+{
+  "version_prepared": "1.25.4",
+  "java_tests": 78,
+  "python_tests": 17,
+  "latest_regular_rounds": 4,
+  "latest_regular_clears": 4,
+  "arena_blocks": 91080,
+  "arena_missing_chunks": 0,
+  "jar_sha256": "0EEB662E2BCB8E89A6026279C7E3D804D453FB7A4D42D6BE1372EC153050F4F6",
+  "limits": "Vanilla damage/AI and scaled client health remain approximations. Frenzy increased speed is measured at 25%; extra damage and freezing progression were exploratory stress parameters, not calibrated server rules. New real observations include displayed HP, attacks, full equipment/attributes, frozen ticks and challenge overlays."
+}

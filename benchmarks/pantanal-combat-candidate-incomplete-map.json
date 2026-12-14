@@ -1,0 +1,58 @@
+[
+  {
+    "run": 0,
+    "source": "derrota-1793408855487.json",
+    "won": false,
+    "alive": true,
+    "kills": 31,
+    "left": 1,
+    "ticks": 800,
+    "minHealth": 11.050007,
+    "entranceRetreat": 0.0,
+    "stalledTicks": 4,
+    "abilities": 6,
+    "stop": "desligado"
+  },
+  {
+    "run": 1,
+    "source": "derrota-1793408876885.json",
+    "won": true,
+    "alive": true,
+    "kills": 30,
+    "left": 0,
+    "ticks": 702,
+    "minHealth": 14.140001,
+    "entranceRetreat": 4.843367721589372,
+    "stalledTicks": 0,
+    "abilities": 3,
+    "stop": "replica de combate"
+  },
+  {
+    "run": 2,
+    "source": "derrota-1793408906835.json",
+    "won": false,
+    "alive": true,
+    "kills": 25,
+    "left": 7,
+    "ticks": 800,
+    "minHealth": 16.630005,
+    "entranceRetreat": 0.0,
+    "stalledTicks": 0,
+    "abilities": 4,
+    "stop": "replica de combate"
+  },
+  {
+    "run": 3,
+    "source": "derrota-1793408928841.json",
+    "won": true,
+    "alive": true,
+    "kills": 32,
+    "left": 0,
+    "ticks": 738,
+    "minHealth": 16.890003,
+    "entranceRetreat": 0.36535500514704466,
+    "stalledTicks": 0,
+    "abilities": 6,
+    "stop": "replica de combate"
+  }
+]

@@ -1,0 +1,50 @@
+{
+  "version": "1.16.0",
+  "date": "2026-10-28",
+  "source_logs": [
+    "build/raid-test-1.16.0.log",
+    "build/loop-empty-test-1.16.0.log"
+  ],
+  "validation": "build, complete raid suite, and exact empty-result loop fixture",
+  "java_tests": 40,
+  "python_tests": 9,
+  "trapdoor_cases": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5
+  ],
+  "no_progress_recovery": true,
+  "combat_rounds": [
+    {
+      "round": 0,
+      "kills": 28,
+      "seconds": 21.1,
+      "min_health": 17.5
+    },
+    {
+      "round": 1,
+      "kills": 28,
+      "seconds": 26.3,
+      "min_health": 17.5
+    },
+    {
+      "round": 2,
+      "kills": 28,
+      "seconds": 25.7,
+      "min_health": 20.0
+    }
+  ],
+  "empty_chest": {
+    "title": "Azar!",
+    "subtitle": "Você não encontrou nada.",
+    "runs": 4,
+    "prizes": 3,
+    "empty": 1,
+    "spawn_commands": 4,
+    "saque_entries": 5,
+    "counted_as_prize": false
+  }
+}

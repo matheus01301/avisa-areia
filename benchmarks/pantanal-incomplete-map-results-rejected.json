@@ -1,0 +1,4 @@
+{
+  "accepted": false,
+  "reason": "User correctly identified artificial bedrock outside small recorded patches. Baseline/candidate comparison does not establish safety on the real map."
+}

@@ -1,0 +1,33 @@
+{
+  "version_prepared": "1.24.0",
+  "java_tests": 69,
+  "python_tests": 16,
+  "native_checks": {
+    "attention-validation-1.24.0.log": 17,
+    "attention-loop-regression-1.24.0.log": 51,
+    "attention-rejoin-regression-1.24.0.log": 16,
+    "attention-final-build-1.24.0.log": 0
+  },
+  "nick_mode": "current_account",
+  "discord_screenshot_verified": true,
+  "jar_sha256": "AD78896919280198AF44C53529663C11AA830802B5C3278C0E3FA92975C81DF4",
+  "installed_profiles": {
+    "modrinth": {
+      "sha256": "AD78896919280198AF44C53529663C11AA830802B5C3278C0E3FA92975C81DF4",
+      "notificacoesWindows": "true",
+      "somNotificacoesWindows": "true",
+      "discordHabilitado": "true"
+    },
+    "sklauncher": {
+      "sha256": "AD78896919280198AF44C53529663C11AA830802B5C3278C0E3FA92975C81DF4",
+      "notificacoesWindows": "true",
+      "somNotificacoesWindows": "true",
+      "discordHabilitado": "true"
+    }
+  },
+  "live_rejoin_verified": true,
+  "live_player": "AtlasOfWar",
+  "live_saque_active": true,
+  "discord_controls_registered": true,
+  "checked_at": 1793314351.2177103
+}

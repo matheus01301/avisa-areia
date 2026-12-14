@@ -1,0 +1,10 @@
+{
+  "results": [
+    "Result[run=0, source=C:\\Users\\Matheus Marinho\\avisa-areia\\benchmarks\\pantanal-recorded-mobs\\congelamento-derrota.json.gz, won=false, alive=false, kills=6, left=25, ticks=250, minHealth=0.0, entranceRetreat=0.0, stalledTicks=0, abilities=1, stop=menu aberto, killsAt40Seconds=6, aliveAt40Seconds=false, minHealthAt40Seconds=0.0, effectModel=calibrated_congelamento_8_kills_20s, challengeSucceeded=false]\r",
+    "Result[run=1, source=C:\\Users\\Matheus Marinho\\avisa-areia\\benchmarks\\pantanal-recorded-mobs\\congelamento-recompensa.json.gz, won=false, alive=false, kills=4, left=28, ticks=234, minHealth=0.0, entranceRetreat=0.0, stalledTicks=0, abilities=0, stop=menu aberto, killsAt40Seconds=4, aliveAt40Seconds=false, minHealthAt40Seconds=0.0, effectModel=calibrated_congelamento_8_kills_20s, challengeSucceeded=false]\r",
+    "Result[run=2, source=C:\\Users\\Matheus Marinho\\avisa-areia\\benchmarks\\pantanal-recorded-mobs\\frenesi-derrota.json.gz, won=false, alive=false, kills=2, left=30, ticks=190, minHealth=0.0, entranceRetreat=0.0, stalledTicks=0, abilities=0, stop=menu aberto, killsAt40Seconds=2, aliveAt40Seconds=false, minHealthAt40Seconds=0.0, effectModel=calibrated_frenesi_8_kills_20s, challengeSucceeded=false]\r",
+    "Result[run=3, source=C:\\Users\\Matheus Marinho\\avisa-areia\\benchmarks\\pantanal-recorded-mobs\\frenesi-recompensa.json.gz, won=false, alive=false, kills=0, left=32, ticks=174, minHealth=0.0, entranceRetreat=0.0, stalledTicks=0, abilities=0, stop=menu aberto, killsAt40Seconds=0, aliveAt40Seconds=false, minHealthAt40Seconds=0.0, effectModel=calibrated_frenesi_8_kills_20s, challengeSucceeded=false]\r"
+  ],
+  "source_log": "build/pantanal-speed-final-1.25.5.log",
+  "interpretation": "Replay damage/healing is approximate; these outcomes do not estimate server win rate."
+}

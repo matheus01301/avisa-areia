@@ -1,0 +1,78 @@
+{
+  "bounds": {
+    "minX": -50,
+    "minY": 34,
+    "minZ": -79,
+    "maxX": 46,
+    "maxY": 70,
+    "maxZ": 17
+  },
+  "blocks": 91080,
+  "palette": 215,
+  "missing_chunks": 0,
+  "sha256": "69cc11fb388b0aae7e6ca3fbfa8b07558391be89f6e17378c6bc942fac7ed853",
+  "materials": [
+    [
+      "Block{minecraft:stone}",
+      18614
+    ],
+    [
+      "Block{minecraft:barrier}",
+      16660
+    ],
+    [
+      "Block{minecraft:blue_glazed_terracotta}",
+      9409
+    ],
+    [
+      "Block{minecraft:stripped_jungle_wood}",
+      7450
+    ],
+    [
+      "Block{minecraft:coal_block}",
+      5634
+    ],
+    [
+      "Block{minecraft:water}",
+      3592
+    ],
+    [
+      "Block{minecraft:smooth_basalt}",
+      2954
+    ],
+    [
+      "Block{minecraft:black_wool}",
+      2720
+    ],
+    [
+      "Block{minecraft:blackstone}",
+      2420
+    ],
+    [
+      "Block{minecraft:green_terracotta}",
+      1435
+    ],
+    [
+      "Block{minecraft:cyan_terracotta}",
+      1001
+    ],
+    [
+      "Block{minecraft:black_terracotta}",
+      838
+    ],
+    [
+      "Block{minecraft:suspicious_sand}",
+      831
+    ],
+    [
+      "Block{minecraft:stripped_oak_wood}",
+      826
+    ],
+    [
+      "Block{minecraft:oak_wood}",
+      810
+    ]
+  ],
+  "startedAt": 1793409821709,
+  "completedAt": 1793409823344
+}

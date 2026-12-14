@@ -1,0 +1,88 @@
+plugins {
+	id 'net.fabricmc.fabric-loom-remap' version "${loom_version}"
+}
+
+base {
+	archivesName = project.name
+}
+
+dependencies {
+	minecraft "com.mojang:minecraft:${project.minecraft_version}"
+	mappings loom.officialMojangMappings()
+	modImplementation "net.fabricmc:fabric-loader:${project.loader_version}"
+	modImplementation "net.fabricmc.fabric-api:fabric-api:${project.fabric_api_version}"
+}
+
+processResources {
+	def version = project.version
+	inputs.property "version", version
+
+	filesMatching("fabric.mod.json") {
+		expand "version": version
+	}
+}
+
+tasks.withType(JavaCompile).configureEach {
+	it.options.release = 21
+	it.options.encoding = "UTF-8"
+}
+
+java {
+	sourceCompatibility = JavaVersion.VERSION_21
+	targetCompatibility = JavaVersion.VERSION_21
+}
+
+dependencies {
+	testImplementation platform("org.junit:junit-bom:5.11.4")
+	testImplementation "org.junit.jupiter:junit-jupiter"
+	testRuntimeOnly "org.junit.platform:junit-platform-launcher"
+}
+
+test {
+	useJUnitPlatform()
+}
+
+// Testes dentro do jogo: ./gradlew runClientGameTest abre um Minecraft, simula
+// o desafio num mundo plano e salva prints em build/run/clientGameTest/screenshots.
+fabricApi {
+	configureTests {
+		createSourceSet = true
+		modId = "avisaareia-gametest"
+		enableGameTests = false
+		enableClientGameTests = true
+		eula = true
+	}
+}
+
+// O sincronizador de pacotes do teste pode travar durante teletransportes.
+// Mantém a rede real do jogo; apenas desliga a barreira extra do harness.
+tasks.named('runClientGameTest') {
+	if (project.hasProperty('combatEffects')) jvmArgs '-Davisaareia.combatEffects=true'
+	if (project.hasProperty('mobCatalog')) jvmArgs "-Davisaareia.mobCatalog=${file(project.property('mobCatalog')).absolutePath}"
+	if (project.hasProperty('pantanalCombatTest')) jvmArgs '-Davisaareia.pantanalCombatTest=true', '-Davisaareia.raidOnly=true', '-Davisaareia.raidReplay=true', "-Davisaareia.combatFixtures=${file('src/gametest/resources/fixtures/pantanal-combat').absolutePath}", "-Davisaareia.arenaMap=${file(project.findProperty('arenaMap') ?: 'benchmarks/pantanal-arena.json.gz').absolutePath}", "-Davisaareia.combatRounds=${project.findProperty('combatRounds') ?: '4'}", "-Davisaareia.combatCap=${project.findProperty('combatCap') ?: '800'}"
+	jvmArgs '-Dfabric.client.gametest.disableNetworkSynchronizer=true'
+	if (project.hasProperty('raidOnly')) jvmArgs '-Davisaareia.raidOnly=true'
+	if (project.hasProperty('loopOnly')) jvmArgs '-Davisaareia.raidOnly=true', '-Davisaareia.loopOnly=true'
+	if (project.hasProperty('navigationOnly')) jvmArgs '-Davisaareia.raidOnly=true', '-Davisaareia.navigationOnly=true'
+	if (project.hasProperty('combatFrom')) jvmArgs '-Davisaareia.raidOnly=true', "-Davisaareia.combatFrom=${project.property('combatFrom')}"
+	if (project.hasProperty('combatUntil')) jvmArgs "-Davisaareia.combatUntil=${project.property('combatUntil')}"
+	if (project.hasProperty('combatOnly')) jvmArgs '-Davisaareia.combatOnly=true'
+	if (project.hasProperty('raidReplay')) jvmArgs '-Davisaareia.raidOnly=true', '-Davisaareia.raidReplay=true', "-Davisaareia.replayRounds=${project.findProperty('replayRounds') ?: '6'}"
+	if (project.hasProperty('includeRaidRegression')) jvmArgs '-Davisaareia.includeRaidRegression=true'
+	if (project.hasProperty('incidentDir')) jvmArgs "-Davisaareia.incidentDir=${file(project.property('incidentDir')).absolutePath}"
+	if (project.hasProperty('waveReplay')) jvmArgs '-Davisaareia.waveReplay=true'
+	if (project.hasProperty('notificationTest')) jvmArgs '-Davisaareia.notificationTest=true', '-Davisaareia.raidOnly=true', '-Davisaareia.raidReplay=true'
+	if (project.hasProperty('discordTest')) jvmArgs '-Davisaareia.discordTest=true', '-Davisaareia.raidOnly=true', '-Davisaareia.loopOnly=true'
+	if (project.hasProperty('rejoinTest')) jvmArgs '-Davisaareia.rejoinTest=true', '-Davisaareia.raidOnly=true', '-Davisaareia.raidReplay=true'
+	if (project.hasProperty('attentionTest')) jvmArgs '-Davisaareia.attentionTest=true', '-Davisaareia.raidOnly=true', '-Davisaareia.raidReplay=true'
+	if (project.hasProperty('islandTest')) jvmArgs '-Davisaareia.islandTest=true', '-Davisaareia.raidOnly=true', '-Davisaareia.raidReplay=true'
+	if (project.hasProperty('pantanalFixTest')) jvmArgs '-Davisaareia.pantanalFixTest=true', '-Davisaareia.raidOnly=true', '-Davisaareia.raidReplay=true'
+	if (project.hasProperty('entryReplay')) jvmArgs '-Davisaareia.entryReplay=true', '-Davisaareia.raidOnly=true', '-Davisaareia.raidReplay=true', "-Davisaareia.entryIncident=${file('src/gametest/resources/fixtures/pantanal-entry.json').absolutePath}"
+	if (project.hasProperty('sandBenchmark')) {
+		jvmArgs '-Davisaareia.benchmark=true'
+		['Rounds': '6', 'Stage': 'screening', 'Seed': '71000', 'Cap': '400', 'Offset': '0',
+		 'Profiles': 'baseline,narrow,balanced,wide'].each { key, fallback ->
+			jvmArgs "-Davisaareia.benchmark.${key.toLowerCase()}=${project.findProperty('bench' + key) ?: fallback}"
+		}
+	}
+}

@@ -1,0 +1,74 @@
+[
+  {
+    "scenario": 0,
+    "layout": 0,
+    "repetition": 0,
+    "survived": false,
+    "kills": 1,
+    "left": 47,
+    "ticks": 196,
+    "minHealth": 0.0,
+    "abilityUses": 0,
+    "maxStalledTicks": 0
+  },
+  {
+    "scenario": 1,
+    "layout": 1,
+    "repetition": 0,
+    "survived": false,
+    "kills": 0,
+    "left": 48,
+    "ticks": 134,
+    "minHealth": 0.0,
+    "abilityUses": 0,
+    "maxStalledTicks": 0
+  },
+  {
+    "scenario": 2,
+    "layout": 2,
+    "repetition": 0,
+    "survived": false,
+    "kills": 1,
+    "left": 47,
+    "ticks": 176,
+    "minHealth": 0.0,
+    "abilityUses": 0,
+    "maxStalledTicks": 0
+  },
+  {
+    "scenario": 3,
+    "layout": 0,
+    "repetition": 1,
+    "survived": false,
+    "kills": 0,
+    "left": 48,
+    "ticks": 130,
+    "minHealth": 0.0,
+    "abilityUses": 0,
+    "maxStalledTicks": 0
+  },
+  {
+    "scenario": 4,
+    "layout": 1,
+    "repetition": 1,
+    "survived": false,
+    "kills": 1,
+    "left": 47,
+    "ticks": 176,
+    "minHealth": 0.0,
+    "abilityUses": 0,
+    "maxStalledTicks": 0
+  },
+  {
+    "scenario": 5,
+    "layout": 2,
+    "repetition": 1,
+    "survived": false,
+    "kills": 3,
+    "left": 45,
+    "ticks": 174,
+    "minHealth": 0.0,
+    "abilityUses": 0,
+    "maxStalledTicks": 0
+  }
+]

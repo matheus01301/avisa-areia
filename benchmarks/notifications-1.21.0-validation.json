@@ -1,0 +1,19 @@
+{
+  "version": "1.21.0",
+  "passed": true,
+  "java_tests": 59,
+  "native_checks": [
+    "automina minimizada mantem 60 fps",
+    "aviso sonoro identifica automina e causa da parada",
+    "avisou mesmo com automacao ativa e teclas tentando mover",
+    "parada manual nao gerou notificacao",
+    "avisou quando o ciclo falhou antes de iniciar o primeiro combate"
+  ],
+  "windows_display_confirmed": true,
+  "sound_enabled": true,
+  "stalled_seconds": 20,
+  "background_fps": 60,
+  "sha256": "D726E64C6B3C62398E8764A5535116651B5696AEB9833E4BDF4388A2695A6046",
+  "validation_log": "build/validation-1.21.0.log",
+  "windows_probe": "build/notification-sound-probe.log"
+}

@@ -1,0 +1,19 @@
+{
+  "installed_at": "2026-10-29T12:42:52.613666+00:00",
+  "profile_name": "Avisa Areia 1.21.11",
+  "version": "fabric-loader-0.18.4-1.21.11",
+  "instance": "C:\\Users\\Matheus Marinho\\AppData\\Roaming\\.minecraft\\instances\\Avisa_Areia_1.21.11",
+  "profile_key": "fabric-loader-1.21.11",
+  "mods": [
+    {
+      "name": "avisa-areia-1.20.0.jar",
+      "sha256": "837a1a15863b21e20052c95e33e2df677f4d5916d043180227ce50bdac76694a"
+    },
+    {
+      "name": "fabric-api-0.141.3+1.21.11.jar",
+      "sha256": "86c453a86139662e775697d03b0ca7867f547374868c0cb3e3dc06f98dbfeef5"
+    }
+  ],
+  "server_list_copied": true,
+  "accounts_modified": false
+}

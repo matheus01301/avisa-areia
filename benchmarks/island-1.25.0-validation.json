@@ -1,0 +1,11 @@
+{
+  "version_prepared": "1.25.0",
+  "java_tests": 74,
+  "python_tests": 17,
+  "native_checks": {
+    "island-validation-1.25.0.log": 12,
+    "island-kraken-regression-1.25.0.log": 51
+  },
+  "jar_sha256": "22B420D069D75420E17C3034B4105B9A4A125810DCD244184C9E94BDB077E6DA",
+  "pantanal_real_victory_verified": false
+}

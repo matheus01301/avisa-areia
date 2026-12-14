@@ -1,0 +1,11 @@
+{
+  "installed_version": "1.22.0",
+  "profiles": [
+    "modrinth",
+    "sklauncher"
+  ],
+  "control_enabled": true,
+  "awaiting_client_reopen": true,
+  "restart_no_longer_deferred": true,
+  "existing_settings_preserved": true
+}

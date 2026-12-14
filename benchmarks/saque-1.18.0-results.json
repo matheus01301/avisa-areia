@@ -1,0 +1,80 @@
+{
+  "version": "1.18.0",
+  "date": "2026-10-28",
+  "minecraft": "1.21.11",
+  "profile": "1.21",
+  "sha256": "4C7C550D3B1085CE324B3471502EE8B956D7859A288423DD36EAFF01A4E706D8",
+  "source_logs": [
+    "build/raid-test-1.18.0.log",
+    "build/combat-regression-1.18.0.log"
+  ],
+  "java_tests": 46,
+  "python_tests": 9,
+  "combat_rounds": [
+    {
+      "round": 0,
+      "kills": 28,
+      "ticks": 448,
+      "seconds": 22.4,
+      "min_health": 20.0,
+      "retreat_ticks": 238,
+      "lateral_ticks": 324,
+      "max_stalled_ticks": 0
+    },
+    {
+      "round": 1,
+      "kills": 28,
+      "ticks": 612,
+      "seconds": 30.6,
+      "min_health": 18.0,
+      "retreat_ticks": 350,
+      "lateral_ticks": 418,
+      "max_stalled_ticks": 0
+    },
+    {
+      "round": 2,
+      "kills": 28,
+      "ticks": 534,
+      "seconds": 26.7,
+      "min_health": 19.0,
+      "retreat_ticks": 284,
+      "lateral_ticks": 396,
+      "max_stalled_ticks": 0
+    },
+    {
+      "round": 3,
+      "kills": 28,
+      "ticks": 330,
+      "seconds": 16.5,
+      "min_health": 10.0,
+      "retreat_ticks": 106,
+      "lateral_ticks": 162,
+      "max_stalled_ticks": 44
+    },
+    {
+      "round": 4,
+      "kills": 28,
+      "ticks": 424,
+      "seconds": 21.2,
+      "min_health": 20.0,
+      "retreat_ticks": 230,
+      "lateral_ticks": 314,
+      "max_stalled_ticks": 0
+    }
+  ],
+  "kills": 140,
+  "dead_end_cases": 2,
+  "dead_end_ticks": 0,
+  "critical_health_start": 5,
+  "critical_health_min": 5,
+  "defeat_cases": 3,
+  "defeat_cases_minimized": true,
+  "difficulty_preserved": "dificil",
+  "trapdoor_cases": 6,
+  "smooth_travel_cases": 2,
+  "walking_backward_ticks": 0,
+  "walking_jump_ticks": 0,
+  "prize_runs": 3,
+  "empty_runs": 1,
+  "loop_continues_after_all_outcomes": true
+}

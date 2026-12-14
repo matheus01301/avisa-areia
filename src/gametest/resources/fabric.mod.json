@@ -1,0 +1,31 @@
+{
+	"schemaVersion": 1,
+	"id": "avisaareia-gametest",
+	"version": "1.0.0",
+	"environment": "client",
+	"mixins": ["avisaareia-gametest.mixins.json"],
+	"entrypoints": {
+		"fabric-client-gametest": [
+			"avisaareia.gametest.AvisaAreiaClientTest",
+			"avisaareia.gametest.AutoMinerClientTest",
+			"avisaareia.gametest.SandCollectionClientTest",
+			"avisaareia.gametest.BackgroundMiningClientTest",
+			"avisaareia.BorderMiningClientTest",
+			"avisaareia.RaidClientTest",
+			"avisaareia.RaidLoopClientTest",
+			"avisaareia.RaidNavigationClientTest",
+			"avisaareia.RaidReplayClientTest",
+			"avisaareia.NotificationClientTest",
+			"avisaareia.RejoinClientTest",
+			"avisaareia.AttentionClientTest",
+			"avisaareia.IslandClientTest",
+			"avisaareia.PantanalFixClientTest",
+			"avisaareia.PantanalEntryReplayTest",
+			"avisaareia.PantanalCombatClientTest",
+			"avisaareia.SandSearchBenchmark"
+		]
+	},
+	"depends": {
+		"avisaareia": "*"
+	}
+}

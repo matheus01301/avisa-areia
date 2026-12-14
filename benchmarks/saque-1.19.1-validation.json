@@ -1,0 +1,54 @@
+{
+  "version": "1.19.1",
+  "local": {
+    "rounds": 12,
+    "deaths": 0,
+    "completed": 12,
+    "kills": 576,
+    "mean_min_health": 10.773334266666666,
+    "mean_completion_seconds": 51.208333333333336,
+    "ability_uses": 94,
+    "interrupted_alive": 0,
+    "alive_at_timeout": 0
+  },
+  "java_tests": 49,
+  "cooldown_retry_observed": true,
+  "sha256": "14FD17DFBFFC7623A47BD83238E125F6FA7273F0C6FC6CDFEBD39C5EF78319F1",
+  "incident_trials": {
+    "without-lead": {
+      "rounds": 6,
+      "deaths": 5,
+      "completed": 0,
+      "kills": 88,
+      "mean_min_health": 2.0883331666666667,
+      "mean_completion_seconds": 0.0,
+      "ability_uses": 16,
+      "interrupted_alive": 1,
+      "alive_at_timeout": 0
+    },
+    "with-lead": {
+      "rounds": 6,
+      "deaths": 5,
+      "completed": 1,
+      "kills": 126,
+      "mean_min_health": 0.12000028333333333,
+      "mean_completion_seconds": 47.4,
+      "ability_uses": 20,
+      "interrupted_alive": 0,
+      "alive_at_timeout": 0
+    },
+    "sprint-rejected": {
+      "rounds": 6,
+      "deaths": 6,
+      "completed": 0,
+      "kills": 6,
+      "mean_min_health": 0.0,
+      "mean_completion_seconds": 0.0,
+      "ability_uses": 0,
+      "interrupted_alive": 0,
+      "alive_at_timeout": 0
+    }
+  },
+  "limitations": "Local vanilla models, not the server plugin. Imported trials reuse two incidents; these are not independent server rounds. Native high attack speed and armor approximate custom combat. No real-server post-1.19.1 mortality estimate yet.",
+  "passed": true
+}

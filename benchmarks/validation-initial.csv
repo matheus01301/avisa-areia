@@ -1,0 +1,31 @@
+stage,profile,width,period,weave,seed,scenario,reveal_radius,column_one_in,aoe,hidden_veins,success,ticks,seconds,cost_seconds,breaks,removed,revealed,advance,reason
+validation,baseline,42.0,1.800,0.0,82000,0,1,192,true,20,true,151,7.550,7.550,103,89,1,21.225,areia encontrada em 27; 66; 3
+validation,narrow,24.0,1.200,0.0,82000,0,1,192,true,20,true,129,6.450,6.450,71,71,2,21.365,areia encontrada em 27; 66; 3
+validation,narrow,24.0,1.200,0.0,82001,1,1,320,true,24,true,134,6.700,6.700,73,44,1,21.840,areia encontrada em 29; 66; 3
+validation,baseline,42.0,1.800,0.0,82001,1,1,320,true,24,true,190,9.500,9.500,113,75,2,25.893,areia encontrada em 29; 66; 3
+validation,baseline,42.0,1.800,0.0,82002,2,1,512,false,5,false,600,30.000,30.000,426,0,0,73.628,timeout
+validation,narrow,24.0,1.200,0.0,82002,2,1,512,false,5,false,600,30.000,30.000,428,0,0,95.538,timeout
+validation,narrow,24.0,1.200,0.0,82003,3,2,192,false,15,false,600,30.000,30.000,468,0,0,104.247,timeout
+validation,baseline,42.0,1.800,0.0,82003,3,2,192,false,15,true,375,18.750,18.750,241,0,1,31.117,areia encontrada em 36; 65; 6
+validation,baseline,42.0,1.800,0.0,82004,4,2,320,true,15,true,270,13.500,13.500,152,98,1,29.986,areia encontrada em 37; 66; 2
+validation,narrow,24.0,1.200,0.0,82004,4,2,320,true,15,true,224,11.200,11.200,114,66,1,29.037,areia encontrada em 37; 66; 2
+validation,narrow,24.0,1.200,0.0,82005,5,2,512,true,10,true,587,29.350,29.350,336,190,1,84.200,areia encontrada em 92; 66; 2
+validation,baseline,42.0,1.800,0.0,82005,5,2,512,true,10,false,600,30.000,30.000,423,283,0,78.200,timeout
+validation,baseline,42.0,1.800,0.0,82006,6,1,192,false,30,true,73,3.650,3.650,32,0,1,7.142,areia encontrada em 13; 65; -1
+validation,narrow,24.0,1.200,0.0,82006,6,1,192,false,30,true,49,2.450,2.450,21,0,1,6.293,areia encontrada em 13; 65; -1
+validation,narrow,24.0,1.200,0.0,82007,7,1,320,false,18,true,505,25.250,25.250,340,0,1,76.245,areia encontrada em 82; 66; -2
+validation,baseline,42.0,1.800,0.0,82007,7,1,320,false,18,false,600,30.000,30.000,401,0,0,68.631,timeout
+validation,baseline,42.0,1.800,0.0,82008,8,1,512,true,9,false,600,30.000,30.000,459,210,0,91.097,timeout
+validation,narrow,24.0,1.200,0.0,82008,8,1,512,true,9,false,600,30.000,30.000,360,247,0,98.786,timeout
+validation,narrow,24.0,1.200,0.0,82009,9,2,192,true,32,true,157,7.850,7.850,85,44,2,23.937,areia encontrada em 32; 66; 3
+validation,baseline,42.0,1.800,0.0,82009,9,2,192,true,32,true,187,9.350,9.350,118,81,2,25.964,areia encontrada em 32; 66; 3
+validation,baseline,42.0,1.800,0.0,82010,10,2,320,false,18,true,460,23.000,23.000,335,0,1,53.591,areia encontrada em 58; 67; -3
+validation,narrow,24.0,1.200,0.0,82010,10,2,320,false,18,true,339,16.950,16.950,239,0,2,54.850,areia encontrada em 60; 67; -3
+validation,narrow,24.0,1.200,0.0,82011,11,2,512,false,16,true,158,7.900,7.900,106,0,1,25.867,areia encontrada em 31; 66; 4
+validation,baseline,42.0,1.800,0.0,82011,11,2,512,false,16,true,228,11.400,11.400,146,0,1,24.200,areia encontrada em 31; 66; 4
+validation,baseline,42.0,1.800,0.0,82012,0,1,192,true,29,true,49,2.450,2.450,22,32,2,5.669,areia encontrada em 12; 65; 4
+validation,narrow,24.0,1.200,0.0,82012,0,1,192,true,29,true,155,7.750,7.750,86,55,1,23.902,areia encontrada em 30; 66; 1
+validation,narrow,24.0,1.200,0.0,82013,1,1,320,true,20,true,346,17.300,17.300,205,137,1,55.181,areia encontrada em 58; 66; 2
+validation,baseline,42.0,1.800,0.0,82013,1,1,320,true,20,true,370,18.500,18.500,241,178,1,51.505,areia encontrada em 58; 66; 2
+validation,baseline,42.0,1.800,0.0,82014,2,1,512,false,6,false,600,30.000,30.000,444,0,0,77.247,timeout
+validation,narrow,24.0,1.200,0.0,82014,2,1,512,false,6,false,600,30.000,30.000,437,0,0,97.181,timeout

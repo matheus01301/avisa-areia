@@ -1,0 +1,14 @@
+﻿{
+    "installed_at":  "2026-10-28T22:17:37.0413255-03:00",
+    "version":  "1.19.0",
+    "destination":  "C:\\Users\\Matheus Marinho\\AppData\\Roaming\\ModrinthApp\\profiles\\1.21\\mods\\avisa-areia-1.19.0.jar",
+    "sha256":  "1EF118C8751BB17C9B4F694CD414716CF0748A8472EA60EFFEBC6ECEF0902339",
+    "backups":  [
+                    {
+                        "original":  "C:\\Users\\Matheus Marinho\\AppData\\Roaming\\ModrinthApp\\profiles\\1.21\\mods\\avisa-areia-1.18.0.jar",
+                        "disabled":  "C:\\Users\\Matheus Marinho\\AppData\\Roaming\\ModrinthApp\\profiles\\1.21\\mods\\avisa-areia-1.18.0.jar.disabled",
+                        "backup":  "C:\\Users\\Matheus Marinho\\avisa-areia\\build\\mod-backups\\20261028-221735\\avisa-areia-1.18.0.jar"
+                    }
+                ],
+    "minecraft_closed":  1
+}
