@@ -99,7 +99,6 @@ public final class AutoSaque {
 	public void toggle() { if (active) stop("interrompido por você"); else start(); }
 
 	public void start() {
-		if (!AvisaAreia.automationAllowed()) return;
 		Minecraft client = Minecraft.getInstance();
 		if (active) return;
 		if (client.player == null || client.level == null || client.screen != null) { report("Entre no Saque antes de ligar o modo."); return; }

@@ -103,7 +103,6 @@ public final class AutoMiner {
 	}
 
 	public void start() {
-		if (!AvisaAreia.automationAllowed()) return;
 		if (active) {
 			return;
 		}

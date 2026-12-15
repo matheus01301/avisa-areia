@@ -8,8 +8,7 @@
 		"MinecraftInputMixin",
 		"FramerateLimitTrackerMixin",
 		"RaidMessagesMixin",
-		"RaidBossOverlayAccessor",
-		"AttentionPositionMixin"
+		"RaidBossOverlayAccessor"
 	],
 	"injectors": {
 		"defaultRequire": 1

@@ -3,7 +3,9 @@
 	"id": "avisaareia-gametest",
 	"version": "1.0.0",
 	"environment": "client",
-	"mixins": ["avisaareia-gametest.mixins.json"],
+	"mixins": [
+		"avisaareia-gametest.mixins.json"
+	],
 	"entrypoints": {
 		"fabric-client-gametest": [
 			"avisaareia.gametest.AvisaAreiaClientTest",
@@ -16,8 +18,6 @@
 			"avisaareia.RaidNavigationClientTest",
 			"avisaareia.RaidReplayClientTest",
 			"avisaareia.NotificationClientTest",
-			"avisaareia.RejoinClientTest",
-			"avisaareia.AttentionClientTest",
 			"avisaareia.IslandClientTest",
 			"avisaareia.PantanalFixClientTest",
 			"avisaareia.PantanalEntryReplayTest",

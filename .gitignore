@@ -2,7 +2,6 @@
 build/
 run/
 __pycache__/
-discord_bridge/config.json
 logs/
 dist/
 *.pyc

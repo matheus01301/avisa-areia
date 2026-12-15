@@ -181,15 +181,7 @@ public final class RaidLoopClientTest implements FabricClientGameTest {
 			int emptyBefore = context.computeOnClient(client -> AvisaAreia.raidRewards().emptyCount());
 			context.runOnClient(client -> client.player.getInventory().setSelectedSlot(0));
 			context.runOnClient(client -> selectDifficulty(RaidDifficulty.HARD));
-			String remoteStart = null;
-			if (Boolean.getBoolean("avisaareia.discordTest")) {
-				context.runOnClient(client -> AvisaAreia.discord().start(true));
-				context.waitFor(client -> java.nio.file.Files.exists(AvisaAreia.discord().directory().resolve("status.json")), 100);
-				String expired = remote(context, "iniciar", true, null);
-				check(!remoteReply(context, expired).get("ok").getAsBoolean() && scenario.commands == 0, "Discord recusou pedido expirado sem enviar /saque");
-				remoteStart = remote(context, "iniciar", false, null);
-				check(remoteReply(context, remoteStart).get("ok").getAsBoolean(), "Discord iniciou o ciclo pela thread do Minecraft e confirmou execução");
-			} else context.getInput().pressKey(GLFW.GLFW_KEY_H);
+			context.getInput().pressKey(GLFW.GLFW_KEY_H);
 			check(context.computeOnClient(client -> AvisaAreia.raidLoop().isActive()), "H iniciou ciclo no hub");
 			context.waitFor(client -> scenario.commands >= 5 || !AvisaAreia.raidLoop().isActive(), 2400);
 			check(context.computeOnClient(client -> AvisaAreia.raidLoop().isActive()) && scenario.rewards >= 4 && scenario.spawned >= 4 && scenario.empty == 1,
@@ -201,14 +193,7 @@ public final class RaidLoopClientTest implements FabricClientGameTest {
 			check(context.computeOnClient(client -> AvisaAreia.raidRewards().lines().stream().anyMatch(line -> line.contains("Limite de Armazém"))
 				&& AvisaAreia.raidRewards().lines().stream().anyMatch(line -> line.contains("Chaves Ouro"))), "histórico contém as descrições reais");
 			context.waitFor(client -> client.screen instanceof net.minecraft.client.gui.screens.inventory.AbstractContainerScreen<?>, 80);
-			if (Boolean.getBoolean("avisaareia.discordTest")) {
-				String stop = remote(context, "parar", false, null);
-				check(remoteReply(context, stop).get("ok").getAsBoolean(), "Discord parou o ciclo mesmo dentro do menu");
-				remote(context, "iniciar", false, remoteStart); context.waitTicks(20);
-				check(context.computeOnClient(client -> !AvisaAreia.raidLoop().isActive()), "repetir o mesmo ID não reiniciou a automação");
-				String status = remote(context, "status", false, null);
-				check(remoteReply(context, status).get("ok").getAsBoolean(), "Discord leu status sem iniciar nem parar outra instância");
-			} else context.getInput().pressKey(GLFW.GLFW_KEY_H);
+			context.getInput().pressKey(GLFW.GLFW_KEY_H);
 			check(context.computeOnClient(client -> !AvisaAreia.raidLoop().isActive()), "H interrompeu dentro do menu");
 			context.takeScreenshot("saque-ciclo-recompensas");
 			context.runOnClient(client -> { client.player.closeContainer(); client.setScreen(null); }); context.waitTicks(3);
@@ -366,23 +351,6 @@ public final class RaidLoopClientTest implements FabricClientGameTest {
 			check(scenario.clicks == clicksBefore, "menu desconhecido interrompeu sem clicar noutra opção");
 			context.runOnClient(client -> { client.player.closeContainer(); client.setScreen(null); });
 		} finally { scenario.enabled = false; context.runOnClient(client -> { restoreWindow(client); AvisaAreia.raidLoop().stop("fim do teste"); selectDifficulty(RaidDifficulty.HARD); }); }
-	}
-	static String remote(ClientGameTestContext context, String action, boolean expired, String reuse) {
-		String id = reuse == null ? java.util.UUID.randomUUID().toString() : reuse;
-		long now = System.currentTimeMillis() - (expired ? 30000 : 0);
-		context.runOnClient(client -> {
-			var request = new DiscordProtocol.Request(id, AvisaAreia.discord().bootId(), action, now, now + 10000);
-			try { java.nio.file.Files.writeString(AvisaAreia.discord().directory().resolve("commands").resolve(id + ".json"), new com.google.gson.Gson().toJson(request)); }
-			catch (java.io.IOException error) { throw new java.io.UncheckedIOException(error); }
-		});
-		return id;
-	}
-	static com.google.gson.JsonObject remoteReply(ClientGameTestContext context, String id) {
-		context.waitFor(client -> java.nio.file.Files.exists(AvisaAreia.discord().directory().resolve("replies").resolve(id + ".json")), 100);
-		return context.computeOnClient(client -> {
-			try { return com.google.gson.JsonParser.parseString(java.nio.file.Files.readString(AvisaAreia.discord().directory().resolve("replies").resolve(id + ".json"))).getAsJsonObject(); }
-			catch (java.io.IOException error) { throw new java.io.UncheckedIOException(error); }
-		});
 	}
 	private static void restoreWindow(net.minecraft.client.Minecraft client) {
 		GLFW.glfwRestoreWindow(client.getWindow().handle()); GLFW.glfwHideWindow(client.getWindow().handle());

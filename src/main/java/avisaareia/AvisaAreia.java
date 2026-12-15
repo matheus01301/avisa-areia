@@ -81,7 +81,6 @@ public final class AvisaAreia implements ClientModInitializer {
 	private static boolean windowsNotifications = true;
 	private static boolean notificationSound = true;
 	private static int stalledSeconds = 20;
-	private static boolean discordEnabled;
 
 	/** Blocos já anotados nesta sessão (mundo + posição), para não repetir aviso nem linha no CSV. */
 	private static final Set<String> known = new HashSet<>();
@@ -103,15 +102,6 @@ public final class AvisaAreia implements ClientModInitializer {
 	private static final RaidOptions RAID_OPTIONS = new RaidOptions(FabricLoader.getInstance().getConfigDir().resolve("saqueauto.properties"));
 	private static final AutomationWatchdog WATCHDOG = new AutomationWatchdog();
 	static AutomationWatchdog watchdog() { return WATCHDOG; }
-	private static final DiscordControl DISCORD = new DiscordControl();
-	static DiscordControl discord() { return DISCORD; }
-	private static final RejoinFlow REJOIN = new RejoinFlow();
-	static RejoinFlow rejoin() { return REJOIN; }
-	private static final AttentionGuard ATTENTION = new AttentionGuard();
-	static AttentionGuard attention() { return ATTENTION; }
-	static boolean automationAllowed() { return ATTENTION.allowStart(); }
-	public static void onServerPosition(net.minecraft.world.phys.Vec3 from, net.minecraft.world.phys.Vec3 to) { ATTENTION.onServerPosition(from, to); }
-	static void attentionNotification(String title, String message) { if (windowsNotifications) WindowsNotifications.show(title, message, notificationSound); }
 
 	public static AutoMiner autoMiner() {
 		return MINER;
@@ -121,11 +111,10 @@ public final class AvisaAreia implements ClientModInitializer {
 	static RaidLoop raidLoop() { return LOOP; }
 	static RaidRewards raidRewards() { return REWARDS; }
 	static RaidOptions raidOptions() { return RAID_OPTIONS; }
-	public static boolean isAutomationActive() { return MINER.isActive() || RAIDER.isActive() || LOOP.isActive() || REJOIN.isActive(); }
+	public static boolean isAutomationActive() { return MINER.isActive() || RAIDER.isActive() || LOOP.isActive(); }
 	public static void receiveRaidReward(Component message) {
 		if (message == null) return;
 		LOOP.onMessage(message);
-		REJOIN.onMessage(message);
 		Minecraft client = Minecraft.getInstance();
 		REWARDS.server(client.getCurrentServer() == null ? "local" : client.getCurrentServer().ip);
 		try {
@@ -183,7 +172,6 @@ public final class AvisaAreia implements ClientModInitializer {
 	@Override
 	public void onInitializeClient() {
 		loadConfig();
-		ATTENTION.load();
 		try { REWARDS.load(); } catch (IOException ex) { LOGGER.error("Histórico de recompensas não pôde ser lido", ex); }
 		try { RAID_OPTIONS.load(); } catch (IOException ex) { LOGGER.error("Não consegui carregar a dificuldade do Saque", ex); }
 		toggleKey = KeyBindingHelper.registerKeyBinding(new KeyMapping(
@@ -193,21 +181,15 @@ public final class AvisaAreia implements ClientModInitializer {
 		raidKey = KeyBindingHelper.registerKeyBinding(new KeyMapping(
 			"key.avisaareia.saque", InputConstants.Type.KEYSYM, GLFW.GLFW_KEY_H, KeyMapping.Category.MISC));
 		WATCHDOG.start();
-		DISCORD.start(discordEnabled);
 		ClientTickEvents.END_CLIENT_TICK.register(client -> {
-			try { tick(client); } finally { WATCHDOG.capture(client, windowsNotifications, stalledSeconds, notificationSound); DISCORD.capture(client); }
+			try { tick(client); } finally { WATCHDOG.capture(client, windowsNotifications, stalledSeconds, notificationSound); }
 		});
 		net.fabricmc.fabric.api.client.event.lifecycle.v1.ClientLifecycleEvents.CLIENT_STOPPING.register(client -> WATCHDOG.close());
-		net.fabricmc.fabric.api.client.event.lifecycle.v1.ClientLifecycleEvents.CLIENT_STOPPING.register(client -> DISCORD.close());
-		ClientReceiveMessageEvents.GAME.register((message, overlay) -> { if (!overlay) ATTENTION.onChat(message, false, true); receiveRaidReward(message); RAIDER.onMessage(message); });
-		ClientReceiveMessageEvents.CHAT.register((message, signed, sender, params, at) -> {
-			Minecraft client = Minecraft.getInstance();
-			ATTENTION.onChat(message, sender != null && client.player != null && sender.equals(client.player.getGameProfile()), false);
-		});
+		ClientReceiveMessageEvents.GAME.register((message, overlay) -> { receiveRaidReward(message); RAIDER.onMessage(message); });
+
 		ScreenEvents.AFTER_INIT.register((client, screen, width, height) -> {
 			ScreenKeyboardEvents.allowKeyPress(screen).register((current, key) -> {
 				boolean toggle = raidKey.matches(key);
-				if (REJOIN.isActive()) { REJOIN.cancel("controle manual no menu"); LOOP.stop("controle manual no menu"); return !toggle; }
 				if (!LOOP.isActive()) {
 					if (toggle && current instanceof net.minecraft.client.gui.screens.inventory.AbstractContainerScreen<?>
 						&& !(current instanceof net.minecraft.client.gui.screens.inventory.InventoryScreen) && RaidMenu.stage(current.getTitle().getString()) >= 0) { LOOP.toggle(); return false; }
@@ -217,7 +199,6 @@ public final class AvisaAreia implements ClientModInitializer {
 				return !toggle;
 			});
 			ScreenMouseEvents.allowMouseClick(screen).register((current, button) -> {
-				if (REJOIN.isActive()) { REJOIN.cancel("clique manual no menu"); LOOP.stop("clique manual no menu"); }
 				if (LOOP.isActive()) LOOP.stop("clique manual no menu");
 				return true;
 			});
@@ -235,7 +216,6 @@ public final class AvisaAreia implements ClientModInitializer {
 				graphics.drawString(client.font, MINER.status(), 4, 30, 0xFFFFD400);
 			}
 			if ((RAIDER.isActive() || LOOP.isActive()) && !client.options.hideGui) graphics.drawString(client.font, LOOP.status(), 4, 44, 0xFFFFAA30);
-			if (ATTENTION.isPaused() && !client.options.hideGui) graphics.drawString(client.font, client.font.plainSubstrByWidth(ATTENTION.status(), client.getWindow().getGuiScaledWidth() - 8), 4, 44, 0xFFFF5555);
 			if (client.player != null && !client.options.hideGui) {
 				REWARDS.server(client.getCurrentServer() == null ? "local" : client.getCurrentServer().ip);
 				if (REWARDS.total() > 0 || REWARDS.emptyCount() > 0 || LOOP.isActive()) {
@@ -390,22 +370,18 @@ public final class AvisaAreia implements ClientModInitializer {
 	}
 
 	private static void tick(Minecraft client) {
-		ATTENTION.tick(client);
 		trackLevel(client.level);
-		REJOIN.tick(client);
 		while (toggleKey.consumeClick()) {
 			if (client.screen == null) {
 				setEnabled(!enabled);
 			}
 		}
 		while (autoKey.consumeClick()) {
-			REJOIN.cancel("interrompido por voce");
 			if (client.screen == null) {
 				MINER.toggle();
 			}
 		}
 		while (raidKey.consumeClick()) {
-			if (REJOIN.isActive()) { REJOIN.cancel("interrompido por voce"); LOOP.stop("interrompido por voce"); continue; }
 			if (client.screen == null || LOOP.isActive()) LOOP.toggle();
 		}
 		if (client.level == null || client.player == null) {
@@ -591,7 +567,6 @@ public final class AvisaAreia implements ClientModInitializer {
 			windowsNotifications = Boolean.parseBoolean(props.getProperty("notificacoesWindows", "true"));
 			notificationSound = Boolean.parseBoolean(props.getProperty("somNotificacoesWindows", "true"));
 			stalledSeconds = Math.max(15, Math.min(120, Integer.parseInt(props.getProperty("paradoSegundos", "20"))));
-			discordEnabled = Boolean.parseBoolean(props.getProperty("discordHabilitado", "false"));
 		} catch (IOException | IllegalArgumentException e) {
 			LOGGER.warn("Não deu para ler {}: {}", CONFIG, e.toString());
 		}
@@ -608,7 +583,6 @@ public final class AvisaAreia implements ClientModInitializer {
 		props.setProperty("notificacoesWindows", String.valueOf(windowsNotifications));
 		props.setProperty("somNotificacoesWindows", String.valueOf(notificationSound));
 		props.setProperty("paradoSegundos", String.valueOf(stalledSeconds));
-		props.setProperty("discordHabilitado", String.valueOf(discordEnabled));
 		try (Writer writer = Files.newBufferedWriter(CONFIG)) {
 			props.store(writer, "Avisa Areia - blocos: ids separados por virgula; raio: blocos em volta para procurar areia exposta");
 		} catch (IOException e) {

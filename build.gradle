@@ -72,9 +72,6 @@ tasks.named('runClientGameTest') {
 	if (project.hasProperty('incidentDir')) jvmArgs "-Davisaareia.incidentDir=${file(project.property('incidentDir')).absolutePath}"
 	if (project.hasProperty('waveReplay')) jvmArgs '-Davisaareia.waveReplay=true'
 	if (project.hasProperty('notificationTest')) jvmArgs '-Davisaareia.notificationTest=true', '-Davisaareia.raidOnly=true', '-Davisaareia.raidReplay=true'
-	if (project.hasProperty('discordTest')) jvmArgs '-Davisaareia.discordTest=true', '-Davisaareia.raidOnly=true', '-Davisaareia.loopOnly=true'
-	if (project.hasProperty('rejoinTest')) jvmArgs '-Davisaareia.rejoinTest=true', '-Davisaareia.raidOnly=true', '-Davisaareia.raidReplay=true'
-	if (project.hasProperty('attentionTest')) jvmArgs '-Davisaareia.attentionTest=true', '-Davisaareia.raidOnly=true', '-Davisaareia.raidReplay=true'
 	if (project.hasProperty('islandTest')) jvmArgs '-Davisaareia.islandTest=true', '-Davisaareia.raidOnly=true', '-Davisaareia.raidReplay=true'
 	if (project.hasProperty('pantanalFixTest')) jvmArgs '-Davisaareia.pantanalFixTest=true', '-Davisaareia.raidOnly=true', '-Davisaareia.raidReplay=true'
 	if (project.hasProperty('entryReplay')) jvmArgs '-Davisaareia.entryReplay=true', '-Davisaareia.raidOnly=true', '-Davisaareia.raidReplay=true', "-Davisaareia.entryIncident=${file('src/gametest/resources/fixtures/pantanal-entry.json').absolutePath}"

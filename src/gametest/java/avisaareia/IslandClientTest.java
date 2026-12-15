@@ -31,15 +31,14 @@ public final class IslandClientTest implements FabricClientGameTest {
 			server.runCommand("tp @p 2.5 65 0.5 -90 0"); server.runCommand("give @p netherite_sword[enchantments={\"minecraft:sharpness\":5},unbreakable={}]");
 			server.runOnServer(s -> scenario.lines(s.getPlayerList().getPlayers().getFirst(), "RANKUP"));
 			context.waitTicks(10);
-			context.runOnClient(client -> { AvisaAreia.discord().start(true); try { AvisaAreia.raidOptions().select(RaidDifficulty.EASY); } catch (Exception error) { throw new RuntimeException(error); } client.options.pauseOnLostFocus = false; });
-			context.waitFor(client -> Files.isDirectory(AvisaAreia.discord().directory().resolve("commands")), 100);
+			context.runOnClient(client -> { try { AvisaAreia.raidOptions().select(RaidDifficulty.EASY); } catch (Exception error) { throw new RuntimeException(error); } client.options.pauseOnLostFocus = false; });
 			select(context, "Pantanal");
-			check(context.computeOnClient(client -> AvisaAreia.raidOptions().island().equals(RaidIsland.PANTANAL) && !AvisaAreia.raidLoop().isActive()), "Discord salvou Pantanal sem iniciar uma partida");
+			check(context.computeOnClient(client -> AvisaAreia.raidOptions().island().equals(RaidIsland.PANTANAL) && !AvisaAreia.raidLoop().isActive()), "/saqueauto ilha salvou Pantanal sem iniciar uma partida");
 			context.runOnClient(client -> AvisaAreia.raidLoop().start());
 			context.waitFor(client -> AvisaAreia.autoSaque().isActive() || !AvisaAreia.raidLoop().isActive(), 500);
 			check(scenario.joins == 1 && scenario.selectedIsland.equals(RaidIsland.PANTANAL) && context.computeOnClient(client -> AvisaAreia.autoSaque().isActive()), "menu escolheu Pantanal e iniciou na dificuldade configurada");
 			context.waitFor(client -> client.level.getEntitiesOfClass(LivingEntity.class, new AABB(8, 63, -4, 20, 69, 4), AutoSaque::enemy).stream().noneMatch(e -> e.isAlive()), 200);
-			check(context.computeOnClient(client -> !AvisaAreia.attention().isPaused()), "reconheceu e combateu esqueleto na ilha Pantanal sem pausa falsa");
+			check(context.computeOnClient(client -> AvisaAreia.autoSaque().isActive() || !AvisaAreia.raidLoop().isActive()), "reconheceu e combateu esqueleto na ilha Pantanal");
 			context.runOnClient(client -> AvisaAreia.raidLoop().stop("interrompido pelo teste"));
 			server.runCommand("fill 4 65 -1 5 66 1 cobweb"); server.runCommand("tp @p 2.5 65 0.5 -90 0"); context.waitTicks(5);
 			context.runOnClient(client -> {
@@ -72,9 +71,7 @@ public final class IslandClientTest implements FabricClientGameTest {
 		}
 	}
 	private static void select(ClientGameTestContext context, String value) {
-		String id = java.util.UUID.randomUUID().toString(); long now = System.currentTimeMillis();
-		context.runOnClient(client -> { try { Files.writeString(AvisaAreia.discord().directory().resolve("commands").resolve(id + ".json"), new com.google.gson.Gson().toJson(new DiscordProtocol.Request(id, AvisaAreia.discord().bootId(), "ilha", now, now + 10000, value))); } catch (java.io.IOException error) { throw new java.io.UncheckedIOException(error); } });
-		check(RaidLoopClientTest.remoteReply(context, id).get("ok").getAsBoolean(), "RPC confirmou ilha " + value);
+		check(context.computeOnClient(client -> AvisaAreia.setRaidIsland(value)) == 1, "comando local confirmou ilha " + value);
 	}
 	private static void check(boolean value, String description) { if (!value) throw new AssertionError(description); AvisaAreia.LOGGER.info("[gametest ilhas] ok: {}", description); }
 }

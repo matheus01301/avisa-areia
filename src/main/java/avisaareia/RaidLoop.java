@@ -48,7 +48,6 @@ final class RaidLoop {
 		else start();
 	}
 	void start() {
-		if (!AvisaAreia.automationAllowed()) return;
 		Minecraft client = Minecraft.getInstance();
 		if (active) return;
 		if (client.player == null || client.level == null || client.getConnection() == null) { report("Entre no servidor para iniciar."); return; }

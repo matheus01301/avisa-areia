@@ -26,17 +26,7 @@ class RaidIslandTest {
 		var restored = new RaidOptions(file); restored.load(); assertEquals(RaidIsland.PANTANAL, restored.island()); assertEquals(RaidDifficulty.EASY, restored.difficulty());
 		restored.selectIsland(RaidIsland.KRAKEN); options.load(); assertEquals(RaidIsland.KRAKEN, options.island()); assertEquals(RaidDifficulty.EASY, options.difficulty());
 	}
-	@Test void pantanalRaidReportIsNotMistakenForContact() {
-		String report = "\nRelatório do Saque\n Cidade: Ilha Pantanal (Fácil)\n Mortes totais: 5\n Recompensas encontradas: 0\n Ranking de abates\n AtlasOfWar ▷ 3 abates\n Clique AQUI para ver o replay.";
-		assertNull(AttentionSignals.reason(report, "AtlasOfWar", false, true));
-		assertNotNull(AttentionSignals.reason("Pessoa: AtlasOfWar, responda", "AtlasOfWar", false, true));
-	}
 	@Test void recognizesPantanalSignalsAndRejectsBadIslandRequests() {
 		assertTrue(RaidSignals.read(List.of("Cidade: Ilha Pantanal", "Mobs restantes: 31")).inRaid());
-		long now = 1000;
-		String id = java.util.UUID.randomUUID().toString();
-		assertNull(DiscordProtocol.validate(new DiscordProtocol.Request(id, "boot", "ilha", now, now + 10000, "Pantanal"), "boot", now));
-		assertNotNull(DiscordProtocol.validate(new DiscordProtocol.Request(id, "boot", "ilha", now, now + 10000, "/spawn"), "boot", now));
-		assertNotNull(DiscordProtocol.validate(new DiscordProtocol.Request(id, "boot", "iniciar", now, now + 10000, "Pantanal"), "boot", now));
 	}
 }

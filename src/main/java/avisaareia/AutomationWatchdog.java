@@ -72,7 +72,6 @@ final class AutomationWatchdog implements AutoCloseable {
 			String title = "Avisa Areia: " + current.mode() + " · " + current.player();
 			String message = reason + "\nInstância: " + current.instance();
 			notices++; sink.accept(new Alert(title, message, current.sound()));
-			AvisaAreia.discord().notice(title, message);
 			AvisaAreia.LOGGER.info("[vigia] {}: {}", current.mode(), reason);
 		} catch (RuntimeException error) { AvisaAreia.LOGGER.warn("Falha no vigia da automação", error); }
 	}

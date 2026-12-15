@@ -310,13 +310,6 @@ em um processo PowerShell oculto e temporário, iniciado só quando há um aviso
 O vigia não altera os 60 FPS usados pela automação em segundo plano.
 Teste no Minecraft: `./gradlew build runClientGameTest -PnotificationTest`.
 
-### Monitoramento pelo Discord
-
-A integração do Discord está documentada em [discord_bridge/README.md](discord_bridge/README.md).
-O monitoramento por logs funciona com o jogo atual aberto. O controle remoto
-requer carregar a versão 1.22.0 do mod em um próximo reinício; a instalação em
-uso não foi substituída durante a sessão de 29/10.
-
 ### Contornar a borda da mina
 
 Na versão 1.9, a automina lê a borda real enviada pelo servidor. Quando o
